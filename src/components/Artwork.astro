@@ -2,6 +2,7 @@
 import type { Language } from '../content/schema';
 import paintings from '../data/paintings.json';
 import { copy } from '../lib/content';
+import { pageId } from '../lib/routes';
 interface Props {
   lang: Language;
   variant?: 'panorama' | 'artwork' | 'article-art';
@@ -9,9 +10,8 @@ interface Props {
 }
 const { lang, variant = 'artwork', lazy = true } = Astro.props;
 // Translations share a starting painting; separate frames on a page do not.
-const pageKey = Astro.url.pathname
-  .replace(/^\/(en|de)(?=\/)/, '')
-  .replace(/\//g, '');
+const id = pageId(Astro.url.pathname);
+const pageKey = id === 'home' ? '' : id;
 let hash = pageKey ? 2166136261 : 0;
 for (const char of pageKey)
   hash = Math.imul(hash ^ char.charCodeAt(0), 16777619) >>> 0;

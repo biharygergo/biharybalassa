@@ -16,208 +16,303 @@
     ],
     "redirects": [
       {
-        "source": "/allasajanlat/",
-        "destination": "/careers/",
+        "source": "/about",
+        "destination": "/irodankrol/",
         "type": 301
       },
       {
-        "source": "/allasajanlat",
-        "destination": "/careers/",
-        "type": 301
-      },
-      {
-        "source": "/article/budaors-contra-magyar-allam-jogtorteneti-jelentosegu-sikert-ert-el-irodank-partnere/",
-        "destination": "/news/budaors-case/",
+        "source": "/about/",
+        "destination": "/irodankrol/",
         "type": 301
       },
       {
         "source": "/article/budaors-contra-magyar-allam-jogtorteneti-jelentosegu-sikert-ert-el-irodank-partnere",
-        "destination": "/news/budaors-case/",
+        "destination": "/hirek/budaors-kontra-magyar-allam/",
         "type": 301
       },
       {
-        "source": "/article/dr-bihary-tibor-2021-2024-valasztottbiro-ajanlasi-lista/",
-        "destination": "/news/tibor-bihary-arbitrator-list-2021-2024/",
+        "source": "/article/budaors-contra-magyar-allam-jogtorteneti-jelentosegu-sikert-ert-el-irodank-partnere/",
+        "destination": "/hirek/budaors-kontra-magyar-allam/",
         "type": 301
       },
       {
         "source": "/article/dr-bihary-tibor-2021-2024-valasztottbiro-ajanlasi-lista",
-        "destination": "/news/tibor-bihary-arbitrator-list-2021-2024/",
+        "destination": "/hirek/bihary-tibor-valasztottbiroi-lista-2021-2024/",
         "type": 301
       },
       {
-        "source": "/article/irodank-tamogatasaval-kerult-eladasra-budapest-egyik-legnagyobb-bevasarlokozpontja/",
-        "destination": "/news/mammut-sale/",
+        "source": "/article/dr-bihary-tibor-2021-2024-valasztottbiro-ajanlasi-lista/",
+        "destination": "/hirek/bihary-tibor-valasztottbiroi-lista-2021-2024/",
         "type": 301
       },
       {
         "source": "/article/irodank-tamogatasaval-kerult-eladasra-budapest-egyik-legnagyobb-bevasarlokozpontja",
-        "destination": "/news/mammut-sale/",
+        "destination": "/hirek/mammut-bevasarlokozpont-eladasa/",
         "type": 301
       },
       {
-        "source": "/article/jogi-asszisztens-allashirdetes/",
-        "destination": "/news/legal-assistant-vacancy/",
+        "source": "/article/irodank-tamogatasaval-kerult-eladasra-budapest-egyik-legnagyobb-bevasarlokozpontja/",
+        "destination": "/hirek/mammut-bevasarlokozpont-eladasa/",
         "type": 301
       },
       {
         "source": "/article/jogi-asszisztens-allashirdetes",
-        "destination": "/news/legal-assistant-vacancy/",
+        "destination": "/hirek/jogi-asszisztens-allashirdetes/",
         "type": 301
       },
       {
-        "source": "/article/keszuljon-fel-az-uj-europai-adatvedelmi-rendeletre-gdpr-irodank-tamogatasaval/",
-        "destination": "/news/gdpr-preparation/",
+        "source": "/article/jogi-asszisztens-allashirdetes/",
+        "destination": "/hirek/jogi-asszisztens-allashirdetes/",
         "type": 301
       },
       {
         "source": "/article/keszuljon-fel-az-uj-europai-adatvedelmi-rendeletre-gdpr-irodank-tamogatasaval",
-        "destination": "/news/gdpr-preparation/",
+        "destination": "/hirek/felkeszules-a-gdpr-ra/",
         "type": 301
       },
       {
-        "source": "/article/koronavirus-jarvany-osszefoglalo-a-felmerulo-munkajogi-kerdesekrol/",
-        "destination": "/news/coronavirus-employment/",
+        "source": "/article/keszuljon-fel-az-uj-europai-adatvedelmi-rendeletre-gdpr-irodank-tamogatasaval/",
+        "destination": "/hirek/felkeszules-a-gdpr-ra/",
         "type": 301
       },
       {
         "source": "/article/koronavirus-jarvany-osszefoglalo-a-felmerulo-munkajogi-kerdesekrol",
-        "destination": "/news/coronavirus-employment/",
+        "destination": "/hirek/koronavirus-munkajogi-kerdesek/",
         "type": 301
       },
       {
-        "source": "/article/koronavirus-jarvany-osszefoglalo-a-felmerulo-polgari-jogi-kerdesekrol-vis-maior/",
-        "destination": "/news/coronavirus-force-majeure/",
+        "source": "/article/koronavirus-jarvany-osszefoglalo-a-felmerulo-munkajogi-kerdesekrol/",
+        "destination": "/hirek/koronavirus-munkajogi-kerdesek/",
         "type": 301
       },
       {
         "source": "/article/koronavirus-jarvany-osszefoglalo-a-felmerulo-polgari-jogi-kerdesekrol-vis-maior",
-        "destination": "/news/coronavirus-force-majeure/",
+        "destination": "/hirek/koronavirus-vis-maior/",
         "type": 301
       },
       {
-        "source": "/article/koronavirus-jarvany-osszefoglalo-a-kulfoldi-befektetesek-miniszteri-korlatozasanak-szabalyairol/",
-        "destination": "/news/coronavirus-foreign-investment/",
+        "source": "/article/koronavirus-jarvany-osszefoglalo-a-felmerulo-polgari-jogi-kerdesekrol-vis-maior/",
+        "destination": "/hirek/koronavirus-vis-maior/",
         "type": 301
       },
       {
         "source": "/article/koronavirus-jarvany-osszefoglalo-a-kulfoldi-befektetesek-miniszteri-korlatozasanak-szabalyairol",
-        "destination": "/news/coronavirus-foreign-investment/",
+        "destination": "/hirek/koronavirus-kulfoldi-befektetesek/",
         "type": 301
       },
       {
-        "source": "/article/koronavirus-jarvany-osszefoglalo-a-kurzarbeit-tel-kapcsolatos-szabalyokrol/",
-        "destination": "/news/coronavirus-short-time-work/",
+        "source": "/article/koronavirus-jarvany-osszefoglalo-a-kulfoldi-befektetesek-miniszteri-korlatozasanak-szabalyairol/",
+        "destination": "/hirek/koronavirus-kulfoldi-befektetesek/",
         "type": 301
       },
       {
         "source": "/article/koronavirus-jarvany-osszefoglalo-a-kurzarbeit-tel-kapcsolatos-szabalyokrol",
-        "destination": "/news/coronavirus-short-time-work/",
+        "destination": "/hirek/koronavirus-kurzarbeit/",
         "type": 301
       },
       {
-        "source": "/article/osszefoglalo-a-veszelyhelyzet-miatti-tarsasagi-jogi-valtozasokrol/",
-        "destination": "/news/coronavirus-corporate-decisions/",
+        "source": "/article/koronavirus-jarvany-osszefoglalo-a-kurzarbeit-tel-kapcsolatos-szabalyokrol/",
+        "destination": "/hirek/koronavirus-kurzarbeit/",
         "type": 301
       },
       {
         "source": "/article/osszefoglalo-a-veszelyhelyzet-miatti-tarsasagi-jogi-valtozasokrol",
-        "destination": "/news/coronavirus-corporate-decisions/",
+        "destination": "/hirek/koronavirus-tarsasagi-jogi-valtozasok/",
         "type": 301
       },
       {
-        "source": "/article/sikeresen-zartuk-tranzakciot/",
-        "destination": "/news/transaction-completed/",
+        "source": "/article/osszefoglalo-a-veszelyhelyzet-miatti-tarsasagi-jogi-valtozasokrol/",
+        "destination": "/hirek/koronavirus-tarsasagi-jogi-valtozasok/",
         "type": 301
       },
       {
         "source": "/article/sikeresen-zartuk-tranzakciot",
-        "destination": "/news/transaction-completed/",
+        "destination": "/hirek/antenna-hungaria-felvasarlas/",
         "type": 301
       },
       {
-        "source": "/csapatunk/",
-        "destination": "/team/",
+        "source": "/article/sikeresen-zartuk-tranzakciot/",
+        "destination": "/hirek/antenna-hungaria-felvasarlas/",
         "type": 301
       },
       {
-        "source": "/csapatunk",
-        "destination": "/team/",
+        "source": "/careers",
+        "destination": "/allasajanlat/",
         "type": 301
       },
       {
-        "source": "/de/article/bereiten-sie-sich-mit-hilfe-unserer-kanzlei-auf-die-neue-datenschutzgrundverordnung-gdpr-vor/",
-        "destination": "/de/news/gdpr-preparation/",
+        "source": "/careers/",
+        "destination": "/allasajanlat/",
+        "type": 301
+      },
+      {
+        "source": "/contact",
+        "destination": "/kapcsolat/",
+        "type": 301
+      },
+      {
+        "source": "/contact/",
+        "destination": "/kapcsolat/",
+        "type": 301
+      },
+      {
+        "source": "/de/about",
+        "destination": "/de/kanzlei/",
+        "type": 301
+      },
+      {
+        "source": "/de/about/",
+        "destination": "/de/kanzlei/",
         "type": 301
       },
       {
         "source": "/de/article/bereiten-sie-sich-mit-hilfe-unserer-kanzlei-auf-die-neue-datenschutzgrundverordnung-gdpr-vor",
-        "destination": "/de/news/gdpr-preparation/",
+        "destination": "/de/aktuelles/vorbereitung-auf-die-dsgvo/",
         "type": 301
       },
       {
-        "source": "/de/article/budaoers-v-ungarn-ein-erfolg-ohne-praezedenzfall-fuer-unsere-kanzlei/",
-        "destination": "/de/news/budaors-case/",
+        "source": "/de/article/bereiten-sie-sich-mit-hilfe-unserer-kanzlei-auf-die-neue-datenschutzgrundverordnung-gdpr-vor/",
+        "destination": "/de/aktuelles/vorbereitung-auf-die-dsgvo/",
         "type": 301
       },
       {
         "source": "/de/article/budaoers-v-ungarn-ein-erfolg-ohne-praezedenzfall-fuer-unsere-kanzlei",
-        "destination": "/de/news/budaors-case/",
+        "destination": "/de/aktuelles/budaors-gegen-ungarn/",
         "type": 301
       },
       {
-        "source": "/de/article/ma-transaktion-erfolgreich-abgeschlossen/",
-        "destination": "/de/news/transaction-completed/",
+        "source": "/de/article/budaoers-v-ungarn-ein-erfolg-ohne-praezedenzfall-fuer-unsere-kanzlei/",
+        "destination": "/de/aktuelles/budaors-gegen-ungarn/",
         "type": 301
       },
       {
         "source": "/de/article/ma-transaktion-erfolgreich-abgeschlossen",
-        "destination": "/de/news/transaction-completed/",
+        "destination": "/de/aktuelles/erwerb-von-antenna-hungaria/",
         "type": 301
       },
       {
-        "source": "/de/article/unsere-firma-hilft-beim-verkauf-eines-der-groessten-einkaufzentren-budapest/",
-        "destination": "/de/news/mammut-sale/",
+        "source": "/de/article/ma-transaktion-erfolgreich-abgeschlossen/",
+        "destination": "/de/aktuelles/erwerb-von-antenna-hungaria/",
         "type": 301
       },
       {
         "source": "/de/article/unsere-firma-hilft-beim-verkauf-eines-der-groessten-einkaufzentren-budapest",
-        "destination": "/de/news/mammut-sale/",
+        "destination": "/de/aktuelles/verkauf-des-einkaufszentrums-mammut/",
         "type": 301
       },
       {
-        "source": "/de/bewerbungen/",
-        "destination": "/de/careers/",
+        "source": "/de/article/unsere-firma-hilft-beim-verkauf-eines-der-groessten-einkaufzentren-budapest/",
+        "destination": "/de/aktuelles/verkauf-des-einkaufszentrums-mammut/",
         "type": 301
       },
       {
         "source": "/de/bewerbungen",
-        "destination": "/de/careers/",
+        "destination": "/de/karriere/",
         "type": 301
       },
       {
-        "source": "/de/kontakt/",
-        "destination": "/de/contact/",
+        "source": "/de/bewerbungen/",
+        "destination": "/de/karriere/",
         "type": 301
       },
       {
-        "source": "/de/kontakt",
-        "destination": "/de/contact/",
+        "source": "/de/careers",
+        "destination": "/de/karriere/",
         "type": 301
       },
       {
-        "source": "/de/lawyer/dr-daniel-kurcz-2/",
-        "destination": "/de/people/daniel-kurcz/",
+        "source": "/de/careers/",
+        "destination": "/de/karriere/",
+        "type": 301
+      },
+      {
+        "source": "/de/contact",
+        "destination": "/de/kontakt/",
+        "type": 301
+      },
+      {
+        "source": "/de/contact/",
+        "destination": "/de/kontakt/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise",
+        "destination": "/de/rechtsgebiete/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/",
+        "destination": "/de/rechtsgebiete/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/banking-finance",
+        "destination": "/de/rechtsgebiete/bank-und-finanzierungsrecht/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/banking-finance/",
+        "destination": "/de/rechtsgebiete/bank-und-finanzierungsrecht/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/competition",
+        "destination": "/de/rechtsgebiete/wettbewerbsrecht/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/competition/",
+        "destination": "/de/rechtsgebiete/wettbewerbsrecht/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/corporate-ma",
+        "destination": "/de/rechtsgebiete/gesellschaftsrecht-und-ma/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/corporate-ma/",
+        "destination": "/de/rechtsgebiete/gesellschaftsrecht-und-ma/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/employment",
+        "destination": "/de/rechtsgebiete/arbeitsrecht/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/employment/",
+        "destination": "/de/rechtsgebiete/arbeitsrecht/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/litigation-arbitration",
+        "destination": "/de/rechtsgebiete/prozessfuehrung-und-schiedsverfahren/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/litigation-arbitration/",
+        "destination": "/de/rechtsgebiete/prozessfuehrung-und-schiedsverfahren/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/real-estate",
+        "destination": "/de/rechtsgebiete/immobilienrecht/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/real-estate/",
+        "destination": "/de/rechtsgebiete/immobilienrecht/",
         "type": 301
       },
       {
         "source": "/de/lawyer/dr-daniel-kurcz-2",
-        "destination": "/de/people/daniel-kurcz/",
+        "destination": "/de/team/daniel-kurcz/",
         "type": 301
       },
       {
-        "source": "/de/lawyer/dr-ibolya-slegl/",
-        "destination": "/de/team/",
+        "source": "/de/lawyer/dr-daniel-kurcz-2/",
+        "destination": "/de/team/daniel-kurcz/",
         "type": 301
       },
       {
@@ -226,7 +321,7 @@
         "type": 301
       },
       {
-        "source": "/de/lawyer/dr-reka-plazar-2/",
+        "source": "/de/lawyer/dr-ibolya-slegl/",
         "destination": "/de/team/",
         "type": 301
       },
@@ -236,33 +331,123 @@
         "type": 301
       },
       {
-        "source": "/de/nachrichten/",
-        "destination": "/de/news/",
+        "source": "/de/lawyer/dr-reka-plazar-2/",
+        "destination": "/de/team/",
         "type": 301
       },
       {
         "source": "/de/nachrichten",
-        "destination": "/de/news/",
+        "destination": "/de/aktuelles/",
         "type": 301
       },
       {
-        "source": "/de/partner/dr-agnes-balassa-2/",
-        "destination": "/de/people/agnes-balassa/",
+        "source": "/de/nachrichten/",
+        "destination": "/de/aktuelles/",
+        "type": 301
+      },
+      {
+        "source": "/de/news",
+        "destination": "/de/aktuelles/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/",
+        "destination": "/de/aktuelles/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/budaors-case",
+        "destination": "/de/aktuelles/budaors-gegen-ungarn/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/budaors-case/",
+        "destination": "/de/aktuelles/budaors-gegen-ungarn/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/gdpr-preparation",
+        "destination": "/de/aktuelles/vorbereitung-auf-die-dsgvo/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/gdpr-preparation/",
+        "destination": "/de/aktuelles/vorbereitung-auf-die-dsgvo/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/mammut-sale",
+        "destination": "/de/aktuelles/verkauf-des-einkaufszentrums-mammut/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/mammut-sale/",
+        "destination": "/de/aktuelles/verkauf-des-einkaufszentrums-mammut/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/transaction-completed",
+        "destination": "/de/aktuelles/erwerb-von-antenna-hungaria/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/transaction-completed/",
+        "destination": "/de/aktuelles/erwerb-von-antenna-hungaria/",
         "type": 301
       },
       {
         "source": "/de/partner/dr-agnes-balassa-2",
-        "destination": "/de/people/agnes-balassa/",
+        "destination": "/de/team/agnes-balassa/",
         "type": 301
       },
       {
-        "source": "/de/partner/dr-tibor-bihary-2/",
-        "destination": "/de/people/tibor-bihary/",
+        "source": "/de/partner/dr-agnes-balassa-2/",
+        "destination": "/de/team/agnes-balassa/",
         "type": 301
       },
       {
         "source": "/de/partner/dr-tibor-bihary-2",
-        "destination": "/de/people/tibor-bihary/",
+        "destination": "/de/team/tibor-bihary/",
+        "type": 301
+      },
+      {
+        "source": "/de/partner/dr-tibor-bihary-2/",
+        "destination": "/de/team/tibor-bihary/",
+        "type": 301
+      },
+      {
+        "source": "/de/people/adam-robert-maraz",
+        "destination": "/de/team/adam-robert-maraz/",
+        "type": 301
+      },
+      {
+        "source": "/de/people/adam-robert-maraz/",
+        "destination": "/de/team/adam-robert-maraz/",
+        "type": 301
+      },
+      {
+        "source": "/de/people/agnes-balassa",
+        "destination": "/de/team/agnes-balassa/",
+        "type": 301
+      },
+      {
+        "source": "/de/people/agnes-balassa/",
+        "destination": "/de/team/agnes-balassa/",
+        "type": 301
+      },
+      {
+        "source": "/de/people/daniel-kurcz",
+        "destination": "/de/team/daniel-kurcz/",
+        "type": 301
+      },
+      {
+        "source": "/de/people/daniel-kurcz/",
+        "destination": "/de/team/daniel-kurcz/",
+        "type": 301
+      },
+      {
+        "source": "/de/people/ibolya-slegl",
+        "destination": "/de/team/",
         "type": 301
       },
       {
@@ -271,7 +456,17 @@
         "type": 301
       },
       {
-        "source": "/de/people/ibolya-slegl",
+        "source": "/de/people/laszlone-szabo",
+        "destination": "/de/team/laszlone-szabo/",
+        "type": 301
+      },
+      {
+        "source": "/de/people/laszlone-szabo/",
+        "destination": "/de/team/laszlone-szabo/",
+        "type": 301
+      },
+      {
+        "source": "/de/people/reka-plazar",
         "destination": "/de/team/",
         "type": 301
       },
@@ -281,93 +476,53 @@
         "type": 301
       },
       {
-        "source": "/de/people/reka-plazar",
-        "destination": "/de/team/",
+        "source": "/de/people/tibor-bihary",
+        "destination": "/de/team/tibor-bihary/",
         "type": 301
       },
       {
-        "source": "/de/rechtsgebiete/",
-        "destination": "/de/expertise/",
-        "type": 301
-      },
-      {
-        "source": "/de/rechtsgebiete",
-        "destination": "/de/expertise/",
-        "type": 301
-      },
-      {
-        "source": "/de/rechtsgebiete/arbeitsrecht/",
-        "destination": "/de/expertise/employment/",
-        "type": 301
-      },
-      {
-        "source": "/de/rechtsgebiete/arbeitsrecht",
-        "destination": "/de/expertise/employment/",
-        "type": 301
-      },
-      {
-        "source": "/de/rechtsgebiete/bank-finanzierungsrecht/",
-        "destination": "/de/expertise/banking-finance/",
+        "source": "/de/people/tibor-bihary/",
+        "destination": "/de/team/tibor-bihary/",
         "type": 301
       },
       {
         "source": "/de/rechtsgebiete/bank-finanzierungsrecht",
-        "destination": "/de/expertise/banking-finance/",
+        "destination": "/de/rechtsgebiete/bank-und-finanzierungsrecht/",
         "type": 301
       },
       {
-        "source": "/de/rechtsgebiete/gesellschaftsrecht-ma/",
-        "destination": "/de/expertise/corporate-ma/",
+        "source": "/de/rechtsgebiete/bank-finanzierungsrecht/",
+        "destination": "/de/rechtsgebiete/bank-und-finanzierungsrecht/",
         "type": 301
       },
       {
         "source": "/de/rechtsgebiete/gesellschaftsrecht-ma",
-        "destination": "/de/expertise/corporate-ma/",
+        "destination": "/de/rechtsgebiete/gesellschaftsrecht-und-ma/",
         "type": 301
       },
       {
-        "source": "/de/rechtsgebiete/immobilienrecht/",
-        "destination": "/de/expertise/real-estate/",
-        "type": 301
-      },
-      {
-        "source": "/de/rechtsgebiete/immobilienrecht",
-        "destination": "/de/expertise/real-estate/",
-        "type": 301
-      },
-      {
-        "source": "/de/rechtsgebiete/prozessfuehrung-schiedsverfahren/",
-        "destination": "/de/expertise/litigation-arbitration/",
+        "source": "/de/rechtsgebiete/gesellschaftsrecht-ma/",
+        "destination": "/de/rechtsgebiete/gesellschaftsrecht-und-ma/",
         "type": 301
       },
       {
         "source": "/de/rechtsgebiete/prozessfuehrung-schiedsverfahren",
-        "destination": "/de/expertise/litigation-arbitration/",
+        "destination": "/de/rechtsgebiete/prozessfuehrung-und-schiedsverfahren/",
         "type": 301
       },
       {
-        "source": "/de/rechtsgebiete/wettbewerbsrecht/",
-        "destination": "/de/expertise/competition/",
-        "type": 301
-      },
-      {
-        "source": "/de/rechtsgebiete/wettbewerbsrecht",
-        "destination": "/de/expertise/competition/",
-        "type": 301
-      },
-      {
-        "source": "/de/team/laszlone-szabo-2/",
-        "destination": "/de/people/laszlone-szabo/",
+        "source": "/de/rechtsgebiete/prozessfuehrung-schiedsverfahren/",
+        "destination": "/de/rechtsgebiete/prozessfuehrung-und-schiedsverfahren/",
         "type": 301
       },
       {
         "source": "/de/team/laszlone-szabo-2",
-        "destination": "/de/people/laszlone-szabo/",
+        "destination": "/de/team/laszlone-szabo/",
         "type": 301
       },
       {
-        "source": "/de/ueber-telfa/",
-        "destination": "/de/telfa/",
+        "source": "/de/team/laszlone-szabo-2/",
+        "destination": "/de/team/laszlone-szabo/",
         "type": 301
       },
       {
@@ -376,18 +531,18 @@
         "type": 301
       },
       {
-        "source": "/de/ueber-unsere-kanzlei/",
-        "destination": "/de/about/",
+        "source": "/de/ueber-telfa/",
+        "destination": "/de/telfa/",
         "type": 301
       },
       {
         "source": "/de/ueber-unsere-kanzlei",
-        "destination": "/de/about/",
+        "destination": "/de/kanzlei/",
         "type": 301
       },
       {
-        "source": "/de/unser-team/",
-        "destination": "/de/team/",
+        "source": "/de/ueber-unsere-kanzlei/",
+        "destination": "/de/kanzlei/",
         "type": 301
       },
       {
@@ -396,8 +551,8 @@
         "type": 301
       },
       {
-        "source": "/en/about-our-firm/",
-        "destination": "/en/about/",
+        "source": "/de/unser-team/",
+        "destination": "/de/team/",
         "type": 301
       },
       {
@@ -406,8 +561,8 @@
         "type": 301
       },
       {
-        "source": "/en/about-telfa/",
-        "destination": "/en/telfa/",
+        "source": "/en/about-our-firm/",
+        "destination": "/en/about/",
         "type": 301
       },
       {
@@ -416,8 +571,8 @@
         "type": 301
       },
       {
-        "source": "/en/article/budaors-v-hungary-firm-sets-precedent-landmark-case/",
-        "destination": "/en/news/budaors-case/",
+        "source": "/en/about-telfa/",
+        "destination": "/en/telfa/",
         "type": 301
       },
       {
@@ -426,8 +581,8 @@
         "type": 301
       },
       {
-        "source": "/en/article/coronavirus-pandemic-summary-of-arising-labor-law-questions/",
-        "destination": "/en/news/coronavirus-employment/",
+        "source": "/en/article/budaors-v-hungary-firm-sets-precedent-landmark-case/",
+        "destination": "/en/news/budaors-case/",
         "type": 301
       },
       {
@@ -436,8 +591,8 @@
         "type": 301
       },
       {
-        "source": "/en/article/coronavirus-pandemic-summary-of-the-main-rules-of-the-kurzarbeit/",
-        "destination": "/en/news/coronavirus-short-time-work/",
+        "source": "/en/article/coronavirus-pandemic-summary-of-arising-labor-law-questions/",
+        "destination": "/en/news/coronavirus-employment/",
         "type": 301
       },
       {
@@ -446,8 +601,8 @@
         "type": 301
       },
       {
-        "source": "/en/article/coronavirus-pandemic-summary-on-the-arising-civil-law-issues-vis-maior/",
-        "destination": "/en/news/coronavirus-force-majeure/",
+        "source": "/en/article/coronavirus-pandemic-summary-of-the-main-rules-of-the-kurzarbeit/",
+        "destination": "/en/news/coronavirus-short-time-work/",
         "type": 301
       },
       {
@@ -456,8 +611,8 @@
         "type": 301
       },
       {
-        "source": "/en/article/dr-tibor-bihary-arbitrator-recommendation-list-of-2021-2024/",
-        "destination": "/en/news/tibor-bihary-arbitrator-list-2021-2024/",
+        "source": "/en/article/coronavirus-pandemic-summary-on-the-arising-civil-law-issues-vis-maior/",
+        "destination": "/en/news/coronavirus-force-majeure/",
         "type": 301
       },
       {
@@ -466,8 +621,8 @@
         "type": 301
       },
       {
-        "source": "/en/article/firm-assists-sale-one-biggest-plazas-budapest/",
-        "destination": "/en/news/mammut-sale/",
+        "source": "/en/article/dr-tibor-bihary-arbitrator-recommendation-list-of-2021-2024/",
+        "destination": "/en/news/tibor-bihary-arbitrator-list-2021-2024/",
         "type": 301
       },
       {
@@ -476,8 +631,8 @@
         "type": 301
       },
       {
-        "source": "/en/article/prepare-new-general-data-protection-regulation-gdpr-help-firm/",
-        "destination": "/en/news/gdpr-preparation/",
+        "source": "/en/article/firm-assists-sale-one-biggest-plazas-budapest/",
+        "destination": "/en/news/mammut-sale/",
         "type": 301
       },
       {
@@ -486,8 +641,8 @@
         "type": 301
       },
       {
-        "source": "/en/article/successfully-closed-transaction/",
-        "destination": "/en/news/transaction-completed/",
+        "source": "/en/article/prepare-new-general-data-protection-regulation-gdpr-help-firm/",
+        "destination": "/en/news/gdpr-preparation/",
         "type": 301
       },
       {
@@ -496,8 +651,8 @@
         "type": 301
       },
       {
-        "source": "/en/career/",
-        "destination": "/en/careers/",
+        "source": "/en/article/successfully-closed-transaction/",
+        "destination": "/en/news/transaction-completed/",
         "type": 301
       },
       {
@@ -506,8 +661,8 @@
         "type": 301
       },
       {
-        "source": "/en/lawyer/792/",
-        "destination": "/en/team/",
+        "source": "/en/career/",
+        "destination": "/en/careers/",
         "type": 301
       },
       {
@@ -516,8 +671,8 @@
         "type": 301
       },
       {
-        "source": "/en/lawyer/dr-daniel-kurcz/",
-        "destination": "/en/people/daniel-kurcz/",
+        "source": "/en/lawyer/792/",
+        "destination": "/en/team/",
         "type": 301
       },
       {
@@ -526,8 +681,8 @@
         "type": 301
       },
       {
-        "source": "/en/lawyer/dr-reka-plazar/",
-        "destination": "/en/team/",
+        "source": "/en/lawyer/dr-daniel-kurcz/",
+        "destination": "/en/people/daniel-kurcz/",
         "type": 301
       },
       {
@@ -536,7 +691,7 @@
         "type": 301
       },
       {
-        "source": "/en/our-team/",
+        "source": "/en/lawyer/dr-reka-plazar/",
         "destination": "/en/team/",
         "type": 301
       },
@@ -546,8 +701,8 @@
         "type": 301
       },
       {
-        "source": "/en/partner/dr-agnes-balassa/",
-        "destination": "/en/people/agnes-balassa/",
+        "source": "/en/our-team/",
+        "destination": "/en/team/",
         "type": 301
       },
       {
@@ -556,8 +711,8 @@
         "type": 301
       },
       {
-        "source": "/en/partner/dr-tibor-bihary/",
-        "destination": "/en/people/tibor-bihary/",
+        "source": "/en/partner/dr-agnes-balassa/",
+        "destination": "/en/people/agnes-balassa/",
         "type": 301
       },
       {
@@ -566,8 +721,8 @@
         "type": 301
       },
       {
-        "source": "/en/people/ibolya-slegl/",
-        "destination": "/en/team/",
+        "source": "/en/partner/dr-tibor-bihary/",
+        "destination": "/en/people/tibor-bihary/",
         "type": 301
       },
       {
@@ -576,7 +731,7 @@
         "type": 301
       },
       {
-        "source": "/en/people/reka-plazar/",
+        "source": "/en/people/ibolya-slegl/",
         "destination": "/en/team/",
         "type": 301
       },
@@ -586,8 +741,8 @@
         "type": 301
       },
       {
-        "source": "/en/team/laszlone-szabo/",
-        "destination": "/en/people/laszlone-szabo/",
+        "source": "/en/people/reka-plazar/",
+        "destination": "/en/team/",
         "type": 301
       },
       {
@@ -596,193 +751,368 @@
         "type": 301
       },
       {
-        "source": "/hirek/",
-        "destination": "/news/",
+        "source": "/en/team/laszlone-szabo/",
+        "destination": "/en/people/laszlone-szabo/",
         "type": 301
       },
       {
-        "source": "/hirek",
-        "destination": "/news/",
+        "source": "/expertise",
+        "destination": "/szakteruletek/",
         "type": 301
       },
       {
-        "source": "/hirek/page/2/",
-        "destination": "/news/",
+        "source": "/expertise/",
+        "destination": "/szakteruletek/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/banking-finance",
+        "destination": "/szakteruletek/bank-es-finanszirozasi-jog/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/banking-finance/",
+        "destination": "/szakteruletek/bank-es-finanszirozasi-jog/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/competition",
+        "destination": "/szakteruletek/versenyjog/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/competition/",
+        "destination": "/szakteruletek/versenyjog/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/corporate-ma",
+        "destination": "/szakteruletek/tarsasagi-jog-es-ma/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/corporate-ma/",
+        "destination": "/szakteruletek/tarsasagi-jog-es-ma/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/employment",
+        "destination": "/szakteruletek/munkajog/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/employment/",
+        "destination": "/szakteruletek/munkajog/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/litigation-arbitration",
+        "destination": "/szakteruletek/peres-ugyek-es-valasztottbiraskodas/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/litigation-arbitration/",
+        "destination": "/szakteruletek/peres-ugyek-es-valasztottbiraskodas/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/real-estate",
+        "destination": "/szakteruletek/ingatlanjog/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/real-estate/",
+        "destination": "/szakteruletek/ingatlanjog/",
         "type": 301
       },
       {
         "source": "/hirek/page/2",
-        "destination": "/news/",
+        "destination": "/hirek/",
         "type": 301
       },
       {
-        "source": "/irodankrol/",
-        "destination": "/about/",
-        "type": 301
-      },
-      {
-        "source": "/irodankrol",
-        "destination": "/about/",
-        "type": 301
-      },
-      {
-        "source": "/kapcsolat/",
-        "destination": "/contact/",
-        "type": 301
-      },
-      {
-        "source": "/kapcsolat",
-        "destination": "/contact/",
-        "type": 301
-      },
-      {
-        "source": "/lawyer/dr-kurcz-daniel/",
-        "destination": "/people/daniel-kurcz/",
+        "source": "/hirek/page/2/",
+        "destination": "/hirek/",
         "type": 301
       },
       {
         "source": "/lawyer/dr-kurcz-daniel",
-        "destination": "/people/daniel-kurcz/",
+        "destination": "/csapatunk/kurcz-daniel/",
         "type": 301
       },
       {
-        "source": "/lawyer/dr-plazar-reka/",
-        "destination": "/team/",
+        "source": "/lawyer/dr-kurcz-daniel/",
+        "destination": "/csapatunk/kurcz-daniel/",
         "type": 301
       },
       {
         "source": "/lawyer/dr-plazar-reka",
-        "destination": "/team/",
+        "destination": "/csapatunk/",
         "type": 301
       },
       {
-        "source": "/lawyer/dr-slegl-ibolya/",
-        "destination": "/team/",
+        "source": "/lawyer/dr-plazar-reka/",
+        "destination": "/csapatunk/",
         "type": 301
       },
       {
         "source": "/lawyer/dr-slegl-ibolya",
-        "destination": "/team/",
+        "destination": "/csapatunk/",
         "type": 301
       },
       {
-        "source": "/partner/dr-balassa-agnes/",
-        "destination": "/people/agnes-balassa/",
+        "source": "/lawyer/dr-slegl-ibolya/",
+        "destination": "/csapatunk/",
+        "type": 301
+      },
+      {
+        "source": "/news",
+        "destination": "/hirek/",
+        "type": 301
+      },
+      {
+        "source": "/news/",
+        "destination": "/hirek/",
+        "type": 301
+      },
+      {
+        "source": "/news/budaors-case",
+        "destination": "/hirek/budaors-kontra-magyar-allam/",
+        "type": 301
+      },
+      {
+        "source": "/news/budaors-case/",
+        "destination": "/hirek/budaors-kontra-magyar-allam/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-corporate-decisions",
+        "destination": "/hirek/koronavirus-tarsasagi-jogi-valtozasok/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-corporate-decisions/",
+        "destination": "/hirek/koronavirus-tarsasagi-jogi-valtozasok/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-employment",
+        "destination": "/hirek/koronavirus-munkajogi-kerdesek/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-employment/",
+        "destination": "/hirek/koronavirus-munkajogi-kerdesek/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-force-majeure",
+        "destination": "/hirek/koronavirus-vis-maior/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-force-majeure/",
+        "destination": "/hirek/koronavirus-vis-maior/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-foreign-investment",
+        "destination": "/hirek/koronavirus-kulfoldi-befektetesek/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-foreign-investment/",
+        "destination": "/hirek/koronavirus-kulfoldi-befektetesek/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-short-time-work",
+        "destination": "/hirek/koronavirus-kurzarbeit/",
+        "type": 301
+      },
+      {
+        "source": "/news/coronavirus-short-time-work/",
+        "destination": "/hirek/koronavirus-kurzarbeit/",
+        "type": 301
+      },
+      {
+        "source": "/news/gdpr-preparation",
+        "destination": "/hirek/felkeszules-a-gdpr-ra/",
+        "type": 301
+      },
+      {
+        "source": "/news/gdpr-preparation/",
+        "destination": "/hirek/felkeszules-a-gdpr-ra/",
+        "type": 301
+      },
+      {
+        "source": "/news/legal-assistant-vacancy",
+        "destination": "/hirek/jogi-asszisztens-allashirdetes/",
+        "type": 301
+      },
+      {
+        "source": "/news/legal-assistant-vacancy/",
+        "destination": "/hirek/jogi-asszisztens-allashirdetes/",
+        "type": 301
+      },
+      {
+        "source": "/news/mammut-sale",
+        "destination": "/hirek/mammut-bevasarlokozpont-eladasa/",
+        "type": 301
+      },
+      {
+        "source": "/news/mammut-sale/",
+        "destination": "/hirek/mammut-bevasarlokozpont-eladasa/",
+        "type": 301
+      },
+      {
+        "source": "/news/tibor-bihary-arbitrator-list-2021-2024",
+        "destination": "/hirek/bihary-tibor-valasztottbiroi-lista-2021-2024/",
+        "type": 301
+      },
+      {
+        "source": "/news/tibor-bihary-arbitrator-list-2021-2024/",
+        "destination": "/hirek/bihary-tibor-valasztottbiroi-lista-2021-2024/",
+        "type": 301
+      },
+      {
+        "source": "/news/transaction-completed",
+        "destination": "/hirek/antenna-hungaria-felvasarlas/",
+        "type": 301
+      },
+      {
+        "source": "/news/transaction-completed/",
+        "destination": "/hirek/antenna-hungaria-felvasarlas/",
         "type": 301
       },
       {
         "source": "/partner/dr-balassa-agnes",
-        "destination": "/people/agnes-balassa/",
+        "destination": "/csapatunk/balassa-agnes/",
         "type": 301
       },
       {
-        "source": "/partner/dr-bihary-tibor/",
-        "destination": "/people/tibor-bihary/",
+        "source": "/partner/dr-balassa-agnes/",
+        "destination": "/csapatunk/balassa-agnes/",
         "type": 301
       },
       {
         "source": "/partner/dr-bihary-tibor",
-        "destination": "/people/tibor-bihary/",
+        "destination": "/csapatunk/bihary-tibor/",
         "type": 301
       },
       {
-        "source": "/people/ibolya-slegl/",
-        "destination": "/team/",
+        "source": "/partner/dr-bihary-tibor/",
+        "destination": "/csapatunk/bihary-tibor/",
+        "type": 301
+      },
+      {
+        "source": "/people/adam-robert-maraz",
+        "destination": "/csapatunk/maraz-adam-robert/",
+        "type": 301
+      },
+      {
+        "source": "/people/adam-robert-maraz/",
+        "destination": "/csapatunk/maraz-adam-robert/",
+        "type": 301
+      },
+      {
+        "source": "/people/agnes-balassa",
+        "destination": "/csapatunk/balassa-agnes/",
+        "type": 301
+      },
+      {
+        "source": "/people/agnes-balassa/",
+        "destination": "/csapatunk/balassa-agnes/",
+        "type": 301
+      },
+      {
+        "source": "/people/daniel-kurcz",
+        "destination": "/csapatunk/kurcz-daniel/",
+        "type": 301
+      },
+      {
+        "source": "/people/daniel-kurcz/",
+        "destination": "/csapatunk/kurcz-daniel/",
         "type": 301
       },
       {
         "source": "/people/ibolya-slegl",
-        "destination": "/team/",
+        "destination": "/csapatunk/",
         "type": 301
       },
       {
-        "source": "/people/reka-plazar/",
-        "destination": "/team/",
+        "source": "/people/ibolya-slegl/",
+        "destination": "/csapatunk/",
+        "type": 301
+      },
+      {
+        "source": "/people/laszlone-szabo",
+        "destination": "/csapatunk/szabo-laszlone/",
+        "type": 301
+      },
+      {
+        "source": "/people/laszlone-szabo/",
+        "destination": "/csapatunk/szabo-laszlone/",
         "type": 301
       },
       {
         "source": "/people/reka-plazar",
-        "destination": "/team/",
+        "destination": "/csapatunk/",
         "type": 301
       },
       {
-        "source": "/szakteruletek/",
-        "destination": "/expertise/",
+        "source": "/people/reka-plazar/",
+        "destination": "/csapatunk/",
         "type": 301
       },
       {
-        "source": "/szakteruletek",
-        "destination": "/expertise/",
+        "source": "/people/tibor-bihary",
+        "destination": "/csapatunk/bihary-tibor/",
         "type": 301
       },
       {
-        "source": "/szakteruletek/bank-es-finanszirozasi-jog/",
-        "destination": "/expertise/banking-finance/",
-        "type": 301
-      },
-      {
-        "source": "/szakteruletek/bank-es-finanszirozasi-jog",
-        "destination": "/expertise/banking-finance/",
-        "type": 301
-      },
-      {
-        "source": "/szakteruletek/ingatlanjog/",
-        "destination": "/expertise/real-estate/",
-        "type": 301
-      },
-      {
-        "source": "/szakteruletek/ingatlanjog",
-        "destination": "/expertise/real-estate/",
-        "type": 301
-      },
-      {
-        "source": "/szakteruletek/munkajog/",
-        "destination": "/expertise/employment/",
-        "type": 301
-      },
-      {
-        "source": "/szakteruletek/munkajog",
-        "destination": "/expertise/employment/",
-        "type": 301
-      },
-      {
-        "source": "/szakteruletek/peres-ugyek-valasztottbiraskodas/",
-        "destination": "/expertise/litigation-arbitration/",
+        "source": "/people/tibor-bihary/",
+        "destination": "/csapatunk/bihary-tibor/",
         "type": 301
       },
       {
         "source": "/szakteruletek/peres-ugyek-valasztottbiraskodas",
-        "destination": "/expertise/litigation-arbitration/",
+        "destination": "/szakteruletek/peres-ugyek-es-valasztottbiraskodas/",
         "type": 301
       },
       {
-        "source": "/szakteruletek/tarsasagi-jog-vallalatfelvasarlas/",
-        "destination": "/expertise/corporate-ma/",
+        "source": "/szakteruletek/peres-ugyek-valasztottbiraskodas/",
+        "destination": "/szakteruletek/peres-ugyek-es-valasztottbiraskodas/",
         "type": 301
       },
       {
         "source": "/szakteruletek/tarsasagi-jog-vallalatfelvasarlas",
-        "destination": "/expertise/corporate-ma/",
+        "destination": "/szakteruletek/tarsasagi-jog-es-ma/",
         "type": 301
       },
       {
-        "source": "/szakteruletek/versenyjog/",
-        "destination": "/expertise/competition/",
+        "source": "/szakteruletek/tarsasagi-jog-vallalatfelvasarlas/",
+        "destination": "/szakteruletek/tarsasagi-jog-es-ma/",
         "type": 301
       },
       {
-        "source": "/szakteruletek/versenyjog",
-        "destination": "/expertise/competition/",
+        "source": "/team",
+        "destination": "/csapatunk/",
         "type": 301
       },
       {
-        "source": "/team/szabo-laszlone/",
-        "destination": "/people/laszlone-szabo/",
+        "source": "/team/",
+        "destination": "/csapatunk/",
         "type": 301
       },
       {
         "source": "/team/szabo-laszlone",
-        "destination": "/people/laszlone-szabo/",
+        "destination": "/csapatunk/szabo-laszlone/",
+        "type": 301
+      },
+      {
+        "source": "/team/szabo-laszlone/",
+        "destination": "/csapatunk/szabo-laszlone/",
         "type": 301
       }
     ]

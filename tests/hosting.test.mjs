@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { test } from 'node:test';
+import { localizeContent, localizePath } from '../src/lib/routes.ts';
 
 const json = async (path) => JSON.parse(await readFile(path, 'utf8'));
 const { hosting, emulators } = await json('firebase.json');
@@ -20,7 +21,7 @@ async function pages(dir) {
 const request = (path) => fetch(new URL(path, origin), { redirect: 'manual' });
 
 test('Firebase serves every canonical page without a redirect', async () => {
-  for (const page of await pages('src/content/pages')) {
+  for (const page of localizeContent(await pages('src/content/pages'))) {
     const response = await request(page.path);
     assert.equal(response.status, 200, page.path);
     assert.match(await response.text(), /<h1[\s>]/, page.path);
@@ -38,11 +39,13 @@ test('Firebase executes all legacy 301 redirects and preserves query strings', a
 });
 
 test('Firebase normalizes canonical slashes and keeps missing pages as real 404s', async () => {
-  const response = await request('/expertise/competition');
+  const response = await request(
+    localizePath('/expertise/competition/').replace(/\/$/, ''),
+  );
   assert.equal(response.status, 301);
   assert.equal(
     new URL(response.headers.get('location'), origin).pathname,
-    '/expertise/competition/',
+    localizePath('/expertise/competition/'),
   );
   for (const path of [
     ...(await json('src/data/retired-paths.json')),

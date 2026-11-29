@@ -1,5 +1,5 @@
 import type { Page } from '../content/schema';
-import routes from '../data/routes.json';
+import { routes } from './routes';
 import copy from '../data/locales.json';
 import site from '../data/site.json';
 export const absolute = (path: string) => new URL(path, site.url).href;
