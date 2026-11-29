@@ -1,0 +1,90 @@
+[
+  {
+    "src": "/images/painting.webp",
+    "width": 1600,
+    "height": 1060,
+    "position": "50% 50%",
+    "alt": {
+      "hu": "Bihary Tibor festménye: utcarészlet",
+      "en": "Painting by Tibor Bihary: street scene",
+      "de": "Gemälde von Tibor Bihary: Straßenszene"
+    }
+  },
+  {
+    "src": "/images/paintings/courtyard.webp",
+    "width": 1249,
+    "height": 1600,
+    "position": "50% 60%",
+    "alt": {
+      "hu": "Bihary Tibor festménye: Udvar és szűk utca",
+      "en": "Painting by Tibor Bihary: Courtyard and narrow street",
+      "de": "Gemälde von Tibor Bihary: Innenhof und schmale Gasse"
+    }
+  },
+  {
+    "src": "/images/paintings/blue-abstract.webp",
+    "width": 1280,
+    "height": 1244,
+    "position": "50% 50%",
+    "alt": {
+      "hu": "Bihary Tibor festménye: Absztrakt kompozíció kék és világos tónusokkal",
+      "en": "Painting by Tibor Bihary: Abstract composition in blue and light tones",
+      "de": "Gemälde von Tibor Bihary: Abstrakte Komposition in Blau und hellen Tönen"
+    }
+  },
+  {
+    "src": "/images/paintings/boats-and-reeds.webp",
+    "width": 1261,
+    "height": 1600,
+    "position": "50% 65%",
+    "alt": {
+      "hu": "Bihary Tibor festménye: Csónakok és nádas a vízparton",
+      "en": "Painting by Tibor Bihary: Boats and reeds by the water",
+      "de": "Gemälde von Tibor Bihary: Boote und Schilf am Ufer"
+    }
+  },
+  {
+    "src": "/images/paintings/blue-and-gold.webp",
+    "width": 1262,
+    "height": 1280,
+    "position": "50% 50%",
+    "alt": {
+      "hu": "Bihary Tibor festménye: Absztrakt kompozíció sötétkék és arany tónusokkal",
+      "en": "Painting by Tibor Bihary: Abstract composition in navy and gold tones",
+      "de": "Gemälde von Tibor Bihary: Abstrakte Komposition in Dunkelblau und Gold"
+    }
+  },
+  {
+    "src": "/images/paintings/stone-wall.webp",
+    "width": 1192,
+    "height": 1600,
+    "position": "50% 50%",
+    "alt": {
+      "hu": "Bihary Tibor festménye: Feliratos kőfal részlete",
+      "en": "Painting by Tibor Bihary: Detail of a stone wall with inscriptions",
+      "de": "Gemälde von Tibor Bihary: Detail einer Steinmauer mit Inschriften"
+    }
+  },
+  {
+    "src": "/images/paintings/misty-boats.webp",
+    "width": 1280,
+    "height": 1566,
+    "position": "50% 70%",
+    "alt": {
+      "hu": "Bihary Tibor festménye: Csónakok ködös vízparton",
+      "en": "Painting by Tibor Bihary: Boats on a misty shore",
+      "de": "Gemälde von Tibor Bihary: Boote an einem nebligen Ufer"
+    }
+  },
+  {
+    "src": "/images/paintings/green-sea.webp",
+    "width": 566,
+    "height": 1600,
+    "position": "50% 65%",
+    "alt": {
+      "hu": "Bihary Tibor festménye: Zöldeskék víz és hullámzó part",
+      "en": "Painting by Tibor Bihary: Green-blue water and waves along the shore",
+      "de": "Gemälde von Tibor Bihary: Grünblaues Wasser und Wellen am Ufer"
+    }
+  }
+]

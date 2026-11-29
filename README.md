@@ -22,7 +22,9 @@ npm run dev
 - `src/templates/`: templates for each page type.
 - `src/components/`: shared components, including accessible Radix navigation, language selection and practice accordions. Animations respect reduced-motion preferences.
 - `src/styles/`: base styles, page layouts and interactive components.
-- `public/images/`: the logo, Tibor’s painting and current team photographs.
+- `public/images/`: the logo, Tibor’s paintings and current team photographs.
+
+Paintings are catalogued in `src/data/paintings.json` with image dimensions, descriptive alternative text in all three languages and crop positions. `Artwork.astro` assigns a consistent starting image by page and frame. Its small browser controller crossfades slowly, loads only the next image, offers a pause control and stops for reduced motion, hidden tabs and off-screen frames. Without JavaScript, the first image remains visible. Add optimized WebP files and catalogue entries to expand the collection.
 
 For a new page, add a JSON file with a unique trailing-slash `path`, appropriate `kind`, title, SEO title, description and reciprocal `alternates`. Add articles with their original publication date. Historical articles retain their original context; they should not be treated as current legal guidance.
 

@@ -1,6 +1,6 @@
 ---
 import type { Language } from '../content/schema';
-import site from '../data/site.json';
+import paintings from '../data/paintings.json';
 import { copy } from '../lib/content';
 interface Props {
   lang: Language;
@@ -8,15 +8,78 @@ interface Props {
   lazy?: boolean;
 }
 const { lang, variant = 'artwork', lazy = true } = Astro.props;
+// Translations share a starting painting; separate frames on a page do not.
+const pageKey = Astro.url.pathname
+  .replace(/^\/(en|de)(?=\/)/, '')
+  .replace(/\//g, '');
+let hash = pageKey ? 2166136261 : 0;
+for (const char of pageKey)
+  hash = Math.imul(hash ^ char.charCodeAt(0), 16777619) >>> 0;
+hash = (hash ^ (hash >>> 16)) >>> 0;
+const start =
+  (hash + { panorama: 0, artwork: 3, 'article-art': 5 }[variant]) %
+  paintings.length;
+const slides = paintings.map((painting) => ({
+  ...painting,
+  alt: painting.alt[lang],
+}));
+const first = slides[start];
+const c = copy[lang];
 ---
 
-<figure class={variant}>
-  <img
-    src={site.painting}
-    alt={copy[lang].painting}
-    width="1600"
-    height="800"
-    loading={lazy ? 'lazy' : 'eager'}
-    decoding="async"
-  />
-</figure>
+<painting-viewer
+  class:list={['painting-viewer', variant]}
+  data-slides={JSON.stringify(slides)}
+  data-start={start}
+>
+  <figure class="painting-stage">
+    <img
+      class="painting-slide"
+      data-active
+      src={first.src}
+      alt={first.alt}
+      width={first.width}
+      height={first.height}
+      style={{ objectPosition: first.position }}
+      loading={lazy ? 'lazy' : 'eager'}
+      decoding="async"
+    />
+    <img class="painting-slide" alt="" aria-hidden="true" decoding="async" />
+  </figure>
+  <button
+    class="painting-toggle"
+    type="button"
+    hidden
+    data-pause-label={c.pausePaintings}
+    data-play-label={c.playPaintings}
+    aria-label={c.pausePaintings}
+    title={c.pausePaintings}
+  >
+    <svg
+      class="painting-pause-icon"
+      viewBox="0 0 24 24"
+      width="16"
+      height="16"
+      aria-hidden="true"
+    >
+      <path
+        d="M8 6v12M16 6v12"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      />
+    </svg>
+    <svg
+      class="painting-play-icon"
+      viewBox="0 0 24 24"
+      width="16"
+      height="16"
+      aria-hidden="true"
+    >
+      <path d="m8 5 11 7-11 7Z" fill="currentColor" />
+    </svg>
+  </button>
+</painting-viewer>
+<script>
+  import '../scripts/painting-viewer';
+</script>

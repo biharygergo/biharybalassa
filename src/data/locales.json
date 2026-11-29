@@ -9,7 +9,6 @@
     "profile": "Szakmai bemutatkozás",
     "bio": "Szakmai háttér",
     "allnews": "Összes hír",
-    "painting": "Bihary Tibor festménye · Részlet",
     "arthead": "Bihary Tibor festményei",
     "artbody": "A honlapon Bihary Tibor, az iroda egyik alapító partnerének festményei láthatók.",
     "close": "Bezárás",
@@ -17,7 +16,9 @@
     "careers": "Állásajánlat",
     "partners": "Partnerek",
     "contents": "Az oldalon",
-    "morePractice": "Részletesen a szakterületről"
+    "morePractice": "Részletesen a szakterületről",
+    "pausePaintings": "Vetítés szüneteltetése",
+    "playPaintings": "Vetítés indítása"
   },
   "en": {
     "firm": "Our firm",
@@ -29,7 +30,6 @@
     "profile": "View profile",
     "bio": "Professional background",
     "allnews": "All news",
-    "painting": "Painting by Tibor Bihary · Detail",
     "arthead": "Paintings by Tibor Bihary",
     "artbody": "The paintings on this website are by Tibor Bihary, one of the firm’s founding partners.",
     "close": "Close",
@@ -37,7 +37,9 @@
     "careers": "Careers",
     "partners": "Partners",
     "contents": "On this page",
-    "morePractice": "More about this practice"
+    "morePractice": "More about this practice",
+    "pausePaintings": "Pause slideshow",
+    "playPaintings": "Play slideshow"
   },
   "de": {
     "firm": "Die Kanzlei",
@@ -48,8 +50,7 @@
     "menu": "Menü",
     "profile": "Zum Profil",
     "bio": "Beruflicher Hintergrund",
-    "allnews": "Alle Nachrichten",
-    "painting": "Gemälde von Tibor Bihary · Ausschnitt",
+    "allnews": "Alle Beiträge",
     "arthead": "Gemälde von Tibor Bihary",
     "artbody": "Die Gemälde auf dieser Website stammen von Tibor Bihary, einem der Gründungspartner der Kanzlei.",
     "close": "Schließen",
@@ -57,6 +58,8 @@
     "careers": "Karriere",
     "partners": "Partner",
     "contents": "Auf dieser Seite",
-    "morePractice": "Mehr zu diesem Rechtsgebiet"
+    "morePractice": "Mehr zu diesem Rechtsgebiet",
+    "pausePaintings": "Diashow pausieren",
+    "playPaintings": "Diashow starten"
   }
 }

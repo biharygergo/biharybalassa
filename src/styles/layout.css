@@ -33,6 +33,10 @@
   align-items: end;
 }
 .hero h1 {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: auto;
+  text-wrap: balance;
   font-size: clamp(48px, 5.2vw, 76px);
   margin: 25px 0 0;
 }
@@ -120,10 +124,8 @@
 .art-section p {
   max-width: 420px;
 }
-.artwork img {
-  width: 100%;
+.artwork {
   height: 360px;
-  object-fit: cover;
 }
 .page-heading {
   padding: 75px 0 55px;
@@ -537,7 +539,7 @@ footer {
   .art-section {
     padding: 55px 0;
   }
-  .artwork img {
+  .artwork {
     height: 280px;
   }
   .profile-hero {
