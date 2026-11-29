@@ -1,11 +1,13 @@
 import { getCollection } from 'astro:content';
 import type { Language, Page, PageOf } from '../content/schema';
-import routes from '../data/routes.json';
+import { routes, localizeContent } from './routes';
 import copy from '../data/locales.json';
 
 export { routes, copy };
 export async function getPages(): Promise<Page[]> {
-  return (await getCollection('pages')).map((entry) => entry.data);
+  return (await getCollection('pages')).map((entry) =>
+    localizeContent(entry.data),
+  );
 }
 export function ofKind<K extends Page['kind']>(
   pages: Page[],

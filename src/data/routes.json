@@ -1,32 +1,142 @@
 {
-  "hu": {
-    "home": "/",
-    "about": "/about/",
-    "team": "/team/",
-    "news": "/news/",
-    "contact": "/contact/",
-    "network": "/telfa/",
-    "careers": "/careers/",
-    "expertise": "/expertise/"
+  "about": {
+    "de": "/de/kanzlei/",
+    "en": "/en/about/",
+    "hu": "/irodankrol/"
   },
-  "en": {
-    "home": "/en/",
-    "about": "/en/about/",
-    "team": "/en/team/",
-    "news": "/en/news/",
-    "contact": "/en/contact/",
-    "network": "/en/telfa/",
-    "careers": "/en/careers/",
-    "expertise": "/en/expertise/"
+  "careers": {
+    "de": "/de/karriere/",
+    "en": "/en/careers/",
+    "hu": "/allasajanlat/"
   },
-  "de": {
-    "home": "/de/",
-    "about": "/de/about/",
-    "team": "/de/team/",
-    "news": "/de/news/",
-    "contact": "/de/contact/",
-    "network": "/de/telfa/",
-    "careers": "/de/careers/",
-    "expertise": "/de/expertise/"
+  "contact": {
+    "de": "/de/kontakt/",
+    "en": "/en/contact/",
+    "hu": "/kapcsolat/"
+  },
+  "expertise/banking-finance": {
+    "de": "/de/rechtsgebiete/bank-und-finanzierungsrecht/",
+    "en": "/en/expertise/banking-finance/",
+    "hu": "/szakteruletek/bank-es-finanszirozasi-jog/"
+  },
+  "expertise/competition": {
+    "de": "/de/rechtsgebiete/wettbewerbsrecht/",
+    "en": "/en/expertise/competition/",
+    "hu": "/szakteruletek/versenyjog/"
+  },
+  "expertise/corporate-ma": {
+    "de": "/de/rechtsgebiete/gesellschaftsrecht-und-ma/",
+    "en": "/en/expertise/corporate-ma/",
+    "hu": "/szakteruletek/tarsasagi-jog-es-ma/"
+  },
+  "expertise/employment": {
+    "de": "/de/rechtsgebiete/arbeitsrecht/",
+    "en": "/en/expertise/employment/",
+    "hu": "/szakteruletek/munkajog/"
+  },
+  "expertise/litigation-arbitration": {
+    "de": "/de/rechtsgebiete/prozessfuehrung-und-schiedsverfahren/",
+    "en": "/en/expertise/litigation-arbitration/",
+    "hu": "/szakteruletek/peres-ugyek-es-valasztottbiraskodas/"
+  },
+  "expertise/real-estate": {
+    "de": "/de/rechtsgebiete/immobilienrecht/",
+    "en": "/en/expertise/real-estate/",
+    "hu": "/szakteruletek/ingatlanjog/"
+  },
+  "expertise": {
+    "de": "/de/rechtsgebiete/",
+    "en": "/en/expertise/",
+    "hu": "/szakteruletek/"
+  },
+  "home": {
+    "de": "/de/",
+    "en": "/en/",
+    "hu": "/"
+  },
+  "news/budaors-case": {
+    "de": "/de/aktuelles/budaors-gegen-ungarn/",
+    "en": "/en/news/budaors-case/",
+    "hu": "/hirek/budaors-kontra-magyar-allam/"
+  },
+  "news/gdpr-preparation": {
+    "de": "/de/aktuelles/vorbereitung-auf-die-dsgvo/",
+    "en": "/en/news/gdpr-preparation/",
+    "hu": "/hirek/felkeszules-a-gdpr-ra/"
+  },
+  "news/mammut-sale": {
+    "de": "/de/aktuelles/verkauf-des-einkaufszentrums-mammut/",
+    "en": "/en/news/mammut-sale/",
+    "hu": "/hirek/mammut-bevasarlokozpont-eladasa/"
+  },
+  "news/transaction-completed": {
+    "de": "/de/aktuelles/erwerb-von-antenna-hungaria/",
+    "en": "/en/news/transaction-completed/",
+    "hu": "/hirek/antenna-hungaria-felvasarlas/"
+  },
+  "news": {
+    "de": "/de/aktuelles/",
+    "en": "/en/news/",
+    "hu": "/hirek/"
+  },
+  "people/adam-robert-maraz": {
+    "de": "/de/team/adam-robert-maraz/",
+    "en": "/en/people/adam-robert-maraz/",
+    "hu": "/csapatunk/maraz-adam-robert/"
+  },
+  "people/agnes-balassa": {
+    "de": "/de/team/agnes-balassa/",
+    "en": "/en/people/agnes-balassa/",
+    "hu": "/csapatunk/balassa-agnes/"
+  },
+  "people/daniel-kurcz": {
+    "de": "/de/team/daniel-kurcz/",
+    "en": "/en/people/daniel-kurcz/",
+    "hu": "/csapatunk/kurcz-daniel/"
+  },
+  "people/laszlone-szabo": {
+    "de": "/de/team/laszlone-szabo/",
+    "en": "/en/people/laszlone-szabo/",
+    "hu": "/csapatunk/szabo-laszlone/"
+  },
+  "people/tibor-bihary": {
+    "de": "/de/team/tibor-bihary/",
+    "en": "/en/people/tibor-bihary/",
+    "hu": "/csapatunk/bihary-tibor/"
+  },
+  "team": {
+    "de": "/de/team/",
+    "en": "/en/team/",
+    "hu": "/csapatunk/"
+  },
+  "telfa": {
+    "de": "/de/telfa/",
+    "en": "/en/telfa/",
+    "hu": "/telfa/"
+  },
+  "news/coronavirus-employment": {
+    "en": "/en/news/coronavirus-employment/",
+    "hu": "/hirek/koronavirus-munkajogi-kerdesek/"
+  },
+  "news/coronavirus-force-majeure": {
+    "en": "/en/news/coronavirus-force-majeure/",
+    "hu": "/hirek/koronavirus-vis-maior/"
+  },
+  "news/coronavirus-short-time-work": {
+    "en": "/en/news/coronavirus-short-time-work/",
+    "hu": "/hirek/koronavirus-kurzarbeit/"
+  },
+  "news/tibor-bihary-arbitrator-list-2021-2024": {
+    "en": "/en/news/tibor-bihary-arbitrator-list-2021-2024/",
+    "hu": "/hirek/bihary-tibor-valasztottbiroi-lista-2021-2024/"
+  },
+  "news/coronavirus-corporate-decisions": {
+    "hu": "/hirek/koronavirus-tarsasagi-jogi-valtozasok/"
+  },
+  "news/coronavirus-foreign-investment": {
+    "hu": "/hirek/koronavirus-kulfoldi-befektetesek/"
+  },
+  "news/legal-assistant-vacancy": {
+    "hu": "/hirek/jogi-asszisztens-allashirdetes/"
   }
 }

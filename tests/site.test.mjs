@@ -5,6 +5,7 @@ import { parse } from 'parse5';
 import { pageSchema } from '../src/content/schema.ts';
 import { serializeJsonLd } from '../src/lib/json-ld.ts';
 import { shouldIndex } from '../src/lib/indexing.ts';
+import { localizeContent, localizePath, routeMap } from '../src/lib/routes.ts';
 
 const json = async (path) => JSON.parse(await readFile(path, 'utf8'));
 async function files(dir) {
@@ -19,7 +20,9 @@ async function files(dir) {
     )
   ).flat();
 }
-const pages = await Promise.all((await files('src/content/pages')).map(json));
+const pages = localizeContent(
+  await Promise.all((await files('src/content/pages')).map(json)),
+);
 const byPath = new Map(pages.map((page) => [page.path, page]));
 const firebase = await json('firebase.json');
 const redirects = firebase.hosting.redirects.map(
@@ -230,7 +233,7 @@ test('sitemap includes all canonical pages and robots follows indexing setting',
 });
 
 test('editorial regressions: continuous biographies, real lists and valid email domains', () => {
-  const biography = byPath.get('/people/daniel-kurcz/').body;
+  const biography = byPath.get(localizePath('/people/daniel-kurcz/')).body;
   assert.equal(biography.length, 1);
   assert.match(
     biography[0].content.map((span) => span.text).join(''),
@@ -295,4 +298,45 @@ test('painting collection has valid assets and consistent multilingual frames', 
     paintings.length,
     'All paintings should appear across server-rendered pages',
   );
+});
+
+test('route map covers every translation and old canonical URLs redirect directly', () => {
+  const destinations = new Set(Object.values(routeMap).flatMap(Object.values));
+  assert.equal(destinations.size, pages.length);
+  for (const path of destinations) assert.ok(byPath.has(path), path);
+  for (const [id, translations] of Object.entries(routeMap)) {
+    for (const [lang, path] of Object.entries(translations)) {
+      const previous = `${lang === 'hu' ? '/' : `/${lang}/`}${id === 'home' ? '' : `${id}/`}`;
+      assert.equal(localizePath(previous), path);
+      assert.equal(
+        localizePath(`${previous}?ref=test#section`),
+        `${path}?ref=test#section`,
+      );
+      if (previous !== path) {
+        for (const from of [previous, previous.replace(/\/$/, '')])
+          assert.ok(
+            redirects.some(
+              (r) => r.from === from && r.to === path && r.type === 301,
+            ),
+            from,
+          );
+      }
+    }
+  }
+});
+
+test('every original WordPress redirect remains covered or is now canonical', async () => {
+  const legacy = await json('src/data/legacy-redirects.json');
+  for (const [source, previousTarget] of Object.entries(legacy)) {
+    const destination = localizePath(previousTarget);
+    if (source === destination || `${source}/` === destination)
+      assert.ok(byPath.has(destination), source);
+    else
+      assert.ok(
+        redirects.some(
+          (r) => r.from === source && r.to === destination && r.type === 301,
+        ),
+        source,
+      );
+  }
 });

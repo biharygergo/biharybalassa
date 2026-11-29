@@ -76,3 +76,9 @@ Add the custom domain and apex-to-www redirect using Firebase Hosting's domain s
 ### Redirects
 
 `firebase.json` is the source of permanent redirects. Each legacy path maps directly to a canonical page with status 301. Keep `trailingSlash: true` to match the site's canonical URLs. No catch-all SPA rewrite is used, so unknown URLs return the generated 404 page. `src/data/retired-paths.json` lists empty WordPress URLs that intentionally remain 404.
+
+### Localized URLs
+
+`src/data/routes.json` is the public URL map, keyed by stable page IDs with HU, EN and DE paths. Content filenames and internal references keep their stable IDs; `src/lib/routes.ts` resolves them when loading content, including translated links, canonicals and structured data. Names use Hungarian order in Hungarian URLs.
+
+After editing a slug, run `npm run routes:generate`. This regenerates Firebase’s direct 301 redirects from `src/data/legacy-redirects.json` and the former canonical URLs. Keep previous URLs in the legacy map when changing an already published localized slug. Builds reject stale redirect configuration, conflicting routes and missing destinations.
