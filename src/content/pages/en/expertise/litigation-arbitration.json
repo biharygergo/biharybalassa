@@ -3,7 +3,7 @@
   "lang": "en",
   "kind": "practice",
   "title": "Litigation and arbitration",
-  "seoTitle": "Litigation and arbitration lawyers in Budapest",
+  "seoTitle": "Litigation and arbitration",
   "description": "Representation in civil and commercial disputes before Hungarian courts and domestic and international arbitration tribunals.",
   "alternates": {
     "de": "/de/expertise/litigation-arbitration/",
@@ -16,14 +16,17 @@
     "Domestic and international arbitration",
     "Negotiated dispute resolution"
   ],
-  "relatedPeople": ["/en/people/daniel-kurcz/"],
+  "relatedPeople": [
+    "/en/people/daniel-kurcz/",
+    "/en/people/adam-robert-maraz/"
+  ],
   "order": 3,
   "body": [
     {
       "type": "paragraph",
       "content": [
         {
-          "text": "Our dispute resolution experience is wide-ranging; we regularly represent our clients before international arbitration courts as well as domestic courts. We have experience at all levels of the Hungarian judicial system, up to the Supreme Court. Through our international partnerships (TELFA), we are also able to assist in representation before foreign courts. We do, however also understand that litigation or arbitration are often not the best way to resolve a dispute between sophisticated commercial entities. We regard the courts as a last resort and aim to resolve our clients’ commercial disputes via negotiation or mediation whenever possible and appropriate."
+          "text": "Our dispute resolution experience is wide-ranging; we regularly represent our clients before international arbitration courts as well as domestic courts. We have experience at all levels of the Hungarian judicial system, up to the Supreme Court. Through our international partnerships (TELFA), we are also able to assist in representation before foreign courts. We do, however, understand that litigation or arbitration are often not the best way to resolve a dispute between sophisticated commercial entities. We regard the courts as a last resort and aim to resolve our clients’ commercial disputes via negotiation or mediation whenever possible and appropriate."
         }
       ]
     }

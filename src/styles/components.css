@@ -405,3 +405,69 @@
     font-size: 13px;
   }
 }
+
+.painting-viewer {
+  display: block;
+  position: relative;
+  background: #f0efeb;
+}
+.painting-stage {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.painting-stage .painting-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1800ms ease-in-out;
+}
+.painting-slide[data-active] {
+  opacity: 1;
+  z-index: 1;
+}
+.painting-slide[data-entering] {
+  opacity: 1;
+  z-index: 2;
+}
+.painting-toggle {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 3;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  opacity: 0.85;
+}
+.painting-toggle:hover,
+.painting-toggle:focus-visible {
+  opacity: 1;
+}
+.painting-toggle[hidden],
+.painting-play-icon {
+  display: none;
+}
+.painting-viewer[data-paused] .painting-play-icon {
+  display: block;
+}
+.painting-viewer[data-paused] .painting-pause-icon {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .painting-stage .painting-slide {
+    transition: none;
+  }
+  .painting-toggle {
+    display: none;
+  }
+}

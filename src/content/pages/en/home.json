@@ -2,9 +2,9 @@
   "path": "/en/",
   "lang": "en",
   "kind": "home",
-  "title": "Business law. In Budapest.",
-  "seoTitle": "Business law firm in Budapest",
-  "description": "Bihary Balassa advises Hungarian and international businesses on corporate law, M&A, finance, property, employment and competition law in Budapest.",
+  "title": "Business law advice and representation",
+  "seoTitle": "Business law advice and representation",
+  "description": "Established in 2002, Bihary Balassa advises Hungarian and international businesses on corporate transactions, financing, real estate and commercial disputes.",
   "alternates": {
     "hu": "/",
     "de": "/de/",
@@ -12,24 +12,42 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Budapest · Business law",
-      "heading": ["Business law.", "In Budapest."],
-      "intro": "We have advised and represented Hungarian and international businesses since 2002.",
+      "eyebrow": "Bihary Balassa Attorneys at Law",
+      "heading": "Business law advice and representation",
+      "intro": "Since 2002, we have advised and represented Hungarian and international businesses in corporate matters, acquisitions and commercial disputes.",
       "languageNote": "We work in Hungarian, English and German."
     },
     "about": {
-      "title": "Our firm",
-      "text": "Bihary Balassa was founded in 2002. We work on corporate matters, acquisitions, financing, property transactions and disputes.",
+      "title": "More than two decades in practice",
+      "text": "Our experience includes acting for Hungarian and international businesses, banks and property developers. We work with independent TELFA member firms on matters involving other jurisdictions.",
       "linkLabel": "More about the firm"
     },
     "founders": {
-      "title": "The founders",
+      "title": "Our founding partners",
       "paths": ["/en/people/tibor-bihary/", "/en/people/agnes-balassa/"],
       "linkLabel": "Meet the full team"
     },
     "art": {
       "title": "Paintings by Tibor Bihary",
       "text": "The paintings on this website are by Tibor Bihary, one of the firm’s founding partners."
+    },
+    "experience": {
+      "title": "Selected work",
+      "linkLabel": "Read about the matter",
+      "items": [
+        {
+          "title": "Antenna Hungária",
+          "sector": "M&A · Telecommunications",
+          "summary": "Advising the buyer on the acquisition of Antenna Hungária, from legal due diligence to negotiations on the transaction documents.",
+          "path": "/en/news/transaction-completed/"
+        },
+        {
+          "title": "Mammut shopping centre",
+          "sector": "M&A · Real estate",
+          "summary": "Advising the seller on the share sale of the Mammut shopping centre. Ágnes Balassa led the transaction negotiations.",
+          "path": "/en/news/mammut-sale/"
+        }
+      ]
     }
   }
 }

@@ -3,7 +3,7 @@
   "lang": "en",
   "kind": "detailed",
   "title": "About our firm",
-  "seoTitle": "About our Budapest law firm",
+  "seoTitle": "About the firm and our experience",
   "description": "Learn about Bihary Balassa, established in 2002, its business law experience, international clients and Hungarian, English and German working languages.",
   "alternates": {
     "de": "/de/about/",
@@ -27,7 +27,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "We provide legal services to a wide range of Hungarian and international clients in the entire field of business law. We advise multi-national clients, financial institutions and small and medium sized companies."
+              "text": "We provide legal services to a wide range of Hungarian and international clients in the entire field of business law. We advise multinational clients, financial institutions and small and medium-sized companies."
             }
           ]
         },
@@ -77,7 +77,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "Our dispute resolution experience is wide-ranging; we regularly represent our clients before international arbitration courts as well as domestic courts. We have experience at all levels of the Hungarian judicial system, up to the Supreme Court. Through our international partnerships (TELFA), we are also able to assist in representation before foreign courts. We do, however also understand that litigation or arbitration are often not the best way to resolve a dispute between sophisticated commercial entities. We regard the courts as a last resort and aim to resolve our clients’ commercial disputes via negotiation or mediation whenever possible and appropriate."
+              "text": "Our dispute resolution experience is wide-ranging; we regularly represent our clients before international arbitration courts as well as domestic courts. We have experience at all levels of the Hungarian judicial system, up to the Supreme Court. Through our international partnerships (TELFA), we are also able to assist in representation before foreign courts. We do, however, understand that litigation or arbitration are often not the best way to resolve a dispute between sophisticated commercial entities. We regard the courts as a last resort and aim to resolve our clients’ commercial disputes via negotiation or mediation whenever possible and appropriate."
             }
           ]
         }
@@ -105,7 +105,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "We frequently advise our clients in the field of labour law (mostly on the employer’s side), we handle questions arising from the termination of employment and work contracts, we assist in labour regulatory work, provide legal counsel in collective contracts and we act in legal disputes in the field of labour law."
+              "text": "We advise primarily employers on employment relationships and their termination, workplace policies and collective agreements. We also represent clients in employment disputes."
             }
           ]
         }
@@ -119,7 +119,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "We have wide-ranging experience in the field of both Hungarian and EU competition law, and represent our clients in the merger control application process with the relevant Competition Authority, we assist in cartel proceedings in front of the Competition Authority and the courts."
+              "text": "We advise on Hungarian and EU competition law, including merger control applications. We also represent clients in cartel proceedings before competition authorities and courts."
             }
           ]
         }

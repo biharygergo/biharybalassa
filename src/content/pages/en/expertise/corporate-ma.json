@@ -2,15 +2,15 @@
   "path": "/en/expertise/corporate-ma/",
   "lang": "en",
   "kind": "practice",
-  "title": "Corporate and M&A",
-  "seoTitle": "Corporate and M&A lawyers in Budapest",
-  "description": "Legal support for company formation, corporate restructuring and acquisitions, for Hungarian and international businesses.",
+  "title": "Corporate law and M&A",
+  "seoTitle": "Corporate law and M&A",
+  "description": "Advice to Hungarian and international businesses on corporate matters, restructurings and acquisitions, from legal due diligence to transaction negotiations.",
   "alternates": {
     "de": "/de/expertise/corporate-ma/",
     "en": "/en/expertise/corporate-ma/",
     "hu": "/expertise/corporate-ma/"
   },
-  "intro": "Legal support for company formation, corporate restructuring and acquisitions, for Hungarian and international businesses.",
+  "intro": "Advice to Hungarian and international businesses on corporate matters, restructurings and acquisitions, from legal due diligence to transaction negotiations.",
   "services": [
     "Company formation and corporate governance",
     "Mergers, demergers and restructuring",
@@ -19,7 +19,8 @@
   "relatedPeople": [
     "/en/people/daniel-kurcz/",
     "/en/people/tibor-bihary/",
-    "/en/people/agnes-balassa/"
+    "/en/people/agnes-balassa/",
+    "/en/people/adam-robert-maraz/"
   ],
   "order": 0,
   "body": [

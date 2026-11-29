@@ -2,8 +2,8 @@
   "path": "/en/expertise/real-estate/",
   "lang": "en",
   "kind": "practice",
-  "title": "Real estate",
-  "seoTitle": "Real estate lawyers in Budapest",
+  "title": "Real estate law",
+  "seoTitle": "Real estate law",
   "description": "Legal support for property developers, asset managers and property holding companies.",
   "alternates": {
     "de": "/de/expertise/real-estate/",
@@ -19,7 +19,8 @@
   "relatedPeople": [
     "/en/people/daniel-kurcz/",
     "/en/people/tibor-bihary/",
-    "/en/people/agnes-balassa/"
+    "/en/people/agnes-balassa/",
+    "/en/people/adam-robert-maraz/"
   ],
   "order": 2,
   "body": [

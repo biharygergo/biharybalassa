@@ -3,7 +3,7 @@
   "lang": "de",
   "kind": "practice",
   "title": "Prozessführung und Schiedsverfahren",
-  "seoTitle": "Prozessführung und Schiedsverfahren – Rechtsanwälte in Budapest",
+  "seoTitle": "Prozessführung und Schiedsverfahren",
   "description": "Vertretung in zivil- und wirtschaftsrechtlichen Streitigkeiten vor ungarischen Gerichten sowie nationalen und internationalen Schiedsgerichten.",
   "alternates": {
     "de": "/de/expertise/litigation-arbitration/",
@@ -16,7 +16,10 @@
     "Nationale und internationale Schiedsverfahren",
     "Verhandlungslösungen bei Streitigkeiten"
   ],
-  "relatedPeople": ["/de/people/daniel-kurcz/"],
+  "relatedPeople": [
+    "/de/people/daniel-kurcz/",
+    "/de/people/adam-robert-maraz/"
+  ],
   "order": 3,
   "body": [
     {
@@ -31,7 +34,7 @@
       "type": "paragraph",
       "content": [
         {
-          "text": "Gleichzeitig wissen und vertreten wir, dass im Wirtschaftsrecht oft nicht der Gerichtsweg die beste Lösung für unsere Mandanten ist. Aus diesem Grund sind wir immer bestrebt, die Streitigkeiten unserer Mandanten in erster Linie auf dem Wege von Verhandlungen beizulegen."
+          "text": "Ein Gerichtsverfahren ist nicht immer die beste Lösung für eine wirtschaftsrechtliche Streitigkeit. Wir prüfen deshalb zunächst, ob sich die Interessen unserer Mandanten durch eine Verhandlungslösung wahren lassen."
         }
       ]
     }

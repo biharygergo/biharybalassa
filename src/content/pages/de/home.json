@@ -2,9 +2,9 @@
   "path": "/de/",
   "lang": "de",
   "kind": "home",
-  "title": "Wirtschaftsrecht. In Budapest.",
-  "seoTitle": "Rechtsanwälte für Wirtschaftsrecht in Budapest",
-  "description": "Bihary Balassa berät ungarische und internationale Unternehmen in Budapest zu Gesellschaftsrecht, M&A, Finanzierung, Immobilien und Wettbewerbsrecht.",
+  "title": "Wirtschaftsrechtliche Beratung und Vertretung",
+  "seoTitle": "Wirtschaftsrechtliche Beratung und Vertretung",
+  "description": "Seit 2002 berät Bihary Balassa ungarische und internationale Unternehmen bei Unternehmenskäufen, Finanzierungen, Immobiliengeschäften und wirtschaftsrechtlichen Streitigkeiten.",
   "alternates": {
     "hu": "/",
     "de": "/de/",
@@ -12,24 +12,42 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Budapest · Wirtschaftsrecht",
-      "heading": ["Wirtschaftsrecht.", "In Budapest."],
-      "intro": "Seit 2002 beraten und vertreten wir ungarische und internationale Unternehmen.",
+      "eyebrow": "Bihary Balassa Rechtsanwälte",
+      "heading": "Wirtschaftsrechtliche Beratung und Vertretung",
+      "intro": "Seit 2002 beraten und vertreten wir ungarische und internationale Unternehmen in gesellschaftsrechtlichen Angelegenheiten, bei Unternehmenskäufen und in wirtschaftsrechtlichen Streitigkeiten.",
       "languageNote": "Wir arbeiten auf Ungarisch, Englisch und Deutsch."
     },
     "about": {
-      "title": "Die Kanzlei",
-      "text": "Bihary Balassa wurde 2002 gegründet. Wir beraten zu Gesellschaftsrecht, Unternehmenskäufen, Finanzierungen, Immobiliengeschäften und Rechtsstreitigkeiten.",
+      "title": "Mehr als zwei Jahrzehnte Erfahrung",
+      "text": "Unsere Erfahrung umfasst Mandate für ungarische und internationale Unternehmen, Banken und Immobilienentwickler. Bei grenzüberschreitenden Mandaten arbeiten wir mit unabhängigen TELFA-Mitgliedskanzleien zusammen.",
       "linkLabel": "Mehr über die Kanzlei"
     },
     "founders": {
-      "title": "Die Gründer",
+      "title": "Unsere Gründungspartner",
       "paths": ["/de/people/tibor-bihary/", "/de/people/agnes-balassa/"],
       "linkLabel": "Das gesamte Team"
     },
     "art": {
       "title": "Gemälde von Tibor Bihary",
       "text": "Die Gemälde auf dieser Website stammen von Tibor Bihary, einem der Gründungspartner der Kanzlei."
+    },
+    "experience": {
+      "title": "Ausgewählte Mandate",
+      "linkLabel": "Mehr zum Mandat",
+      "items": [
+        {
+          "title": "Antenna Hungária",
+          "sector": "M&A · Telekommunikation",
+          "summary": "Beratung des Käufers beim Erwerb von Antenna Hungária, von der rechtlichen Due Diligence bis zur Verhandlung der Transaktionsverträge.",
+          "path": "/de/news/transaction-completed/"
+        },
+        {
+          "title": "Einkaufszentrum Mammut",
+          "sector": "M&A · Immobilien",
+          "summary": "Beratung des Verkäufers beim Verkauf des Einkaufszentrums Mammut im Wege eines Share Deals. Ágnes Balassa leitete die Vertragsverhandlungen.",
+          "path": "/de/news/mammut-sale/"
+        }
+      ]
     }
   }
 }

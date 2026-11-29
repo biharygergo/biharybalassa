@@ -3,14 +3,14 @@
   "lang": "de",
   "kind": "practice",
   "title": "Gesellschaftsrecht und M&A",
-  "seoTitle": "Gesellschaftsrecht und M&A – Rechtsanwälte in Budapest",
-  "description": "Rechtliche Begleitung von Gesellschaftsgründungen, Umstrukturierungen und Unternehmenskäufen für ungarische und internationale Unternehmen.",
+  "seoTitle": "Gesellschaftsrecht und M&A",
+  "description": "Beratung ungarischer und internationaler Unternehmen in gesellschaftsrechtlichen Fragen, bei Umstrukturierungen und Unternehmenskäufen – von der Due Diligence bis zu Vertragsverhandlungen.",
   "alternates": {
     "de": "/de/expertise/corporate-ma/",
     "en": "/en/expertise/corporate-ma/",
     "hu": "/expertise/corporate-ma/"
   },
-  "intro": "Rechtliche Begleitung von Gesellschaftsgründungen, Umstrukturierungen und Unternehmenskäufen für ungarische und internationale Unternehmen.",
+  "intro": "Beratung ungarischer und internationaler Unternehmen in gesellschaftsrechtlichen Fragen, bei Umstrukturierungen und Unternehmenskäufen – von der Due Diligence bis zu Vertragsverhandlungen.",
   "services": [
     "Gesellschaftsgründungen und laufende gesellschaftsrechtliche Fragen",
     "Verschmelzungen, Spaltungen und Umstrukturierungen",
@@ -19,7 +19,8 @@
   "relatedPeople": [
     "/de/people/daniel-kurcz/",
     "/de/people/tibor-bihary/",
-    "/de/people/agnes-balassa/"
+    "/de/people/agnes-balassa/",
+    "/de/people/adam-robert-maraz/"
   ],
   "order": 0,
   "body": [
@@ -27,7 +28,7 @@
       "type": "paragraph",
       "content": [
         {
-          "text": "Einer der Schwerpunkte unserer Rechtsanwaltskanzlei ist das Gebiet der Unternehmenskäufe, die M&A Geschäfte. In den Transaktionen übernehmen wir nicht nur die Aufgaben der rechtlichen Due Diligence Prüfung, die Ausarbeitung und Verhandlung der Transaktionsverträge, aber wir versuchen auch intensiv das Projekt als Ganzes im Interesse unserer Mandanten zu betreuen."
+          "text": "Unternehmenskäufe und M&A-Transaktionen bilden einen Schwerpunkt unserer Kanzlei. Wir begleiten unsere Mandanten während des gesamten Transaktionsprozesses: von der rechtlichen Due Diligence über die Ausarbeitung und Verhandlung der Transaktionsverträge bis zur rechtlichen Koordination des Projekts."
         }
       ]
     },
@@ -35,7 +36,7 @@
       "type": "paragraph",
       "content": [
         {
-          "text": "Fast ausnahmslos alle unserer Mandanten benötigen Beratung in Sachen Gesellschaftsrecht, Firmenrecht, angefangen bei Gesellschaftsgründungen bis zu den komplizierteren gesellschaftsrechtlichen Umstrukturierungen (Spaltungen, Zusammenschlüsse), in denen unser Team große Erfahrung hat."
+          "text": "Wir beraten unsere Mandanten in gesellschaftsrechtlichen Fragen – von der Gesellschaftsgründung und laufenden Unternehmensführung bis zu komplexen Umstrukturierungen, Spaltungen und Verschmelzungen. Unser Team verfügt über umfangreiche Erfahrung in diesen Bereichen."
         }
       ]
     }

@@ -1,0 +1,43 @@
+{
+  "path": "/en/people/adam-robert-maraz/",
+  "lang": "en",
+  "kind": "profile",
+  "title": "Dr. Ádám Róbert Maráz",
+  "seoTitle": "Dr. Ádám Róbert Maráz – Attorney at law",
+  "description": "Dr. Ádám Róbert Maráz, attorney and member of the Budapest Bar Association. His practice covers corporate law, litigation, criminal law and real estate.",
+  "alternates": {
+    "hu": "/people/adam-robert-maraz/",
+    "en": "/en/people/adam-robert-maraz/",
+    "de": "/de/people/adam-robert-maraz/"
+  },
+  "role": "Attorney at law",
+  "group": "colleagues",
+  "image": "/images/people/adam-robert-maraz.webp",
+  "body": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Dr. Ádám Róbert Maráz is an attorney and a member of the Budapest Bar Association. He earned his law degree from the Faculty of Law and Political Sciences at ELTE in 2021 and passed his bar exam in 2025. He expanded his expertise in 2023 by completing TOOLS Higher Education’s training program in English legal terminology."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "He began his professional career at the Administrative Division of the Budapest Metropolitan Court, where he gained comprehensive knowledge of the practice of administrative and judicial decision-making. As a trainee attorney, he primarily handled corporate law transactions and civil litigation; he gained his experience in criminal law under the guidance of attorney Dr. Gábor Papp."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "His main areas of expertise are corporate law, litigation representation, criminal law, and real estate law."
+        }
+      ]
+    }
+  ],
+  "showArtwork": false
+}

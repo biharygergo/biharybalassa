@@ -3,7 +3,7 @@
   "lang": "hu",
   "kind": "practice",
   "title": "Ingatlanjog",
-  "seoTitle": "Ingatlanjog – ügyvédi iroda Budapest",
+  "seoTitle": "Ingatlanjog",
   "description": "Ingatlanfejlesztők, ingatlankezelők és ingatlantulajdonos vállalatok ügyleteinek jogi támogatása.",
   "alternates": {
     "de": "/de/expertise/real-estate/",
@@ -19,7 +19,8 @@
   "relatedPeople": [
     "/people/daniel-kurcz/",
     "/people/agnes-balassa/",
-    "/people/tibor-bihary/"
+    "/people/tibor-bihary/",
+    "/people/adam-robert-maraz/"
   ],
   "order": 2,
   "body": [

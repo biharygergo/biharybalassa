@@ -46,7 +46,7 @@ export const pageSchema = z.discriminatedUnion('kind', [
     home: z.object({
       hero: z.object({
         eyebrow: z.string(),
-        heading: z.tuple([z.string(), z.string()]),
+        heading: z.string().min(1),
         intro: z.string(),
         languageNote: z.string(),
       }),
@@ -54,6 +54,20 @@ export const pageSchema = z.discriminatedUnion('kind', [
         title: z.string(),
         text: z.string(),
         linkLabel: z.string(),
+      }),
+      experience: z.object({
+        title: z.string(),
+        linkLabel: z.string(),
+        items: z
+          .array(
+            z.object({
+              title: z.string(),
+              sector: z.string(),
+              summary: z.string(),
+              path,
+            }),
+          )
+          .min(1),
       }),
       founders: z.object({
         title: z.string(),

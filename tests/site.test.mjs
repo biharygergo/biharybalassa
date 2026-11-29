@@ -52,6 +52,14 @@ test('content conforms to each page type and language links are reciprocal', () 
       assert.equal(translated.alternates[page.lang], page.path);
       assert.equal(translated.kind, page.kind);
     }
+    for (const matter of page.home?.experience.items || []) {
+      assert.equal(
+        byPath.get(matter.path)?.kind,
+        'article',
+        `${page.path}: selected work must link to its source article`,
+      );
+      assert.equal(byPath.get(matter.path)?.lang, page.lang);
+    }
     for (const path of page.relatedPeople || page.home?.founders.paths || []) {
       assert.equal(
         byPath.get(path)?.kind,
@@ -248,4 +256,43 @@ test('editorial regressions: continuous biographies, real lists and valid email 
     if (page.kind === 'profile' || page.kind === 'article')
       assert.notEqual(page.body[0].type, 'heading', page.path);
   }
+});
+
+test('painting collection has valid assets and consistent multilingual frames', async () => {
+  const paintings = await json('src/data/paintings.json');
+  assert.equal(new Set(paintings.map((p) => p.src)).size, paintings.length);
+  for (const painting of paintings) {
+    assert.ok(painting.width > 0 && painting.height > 0);
+    assert.ok((await stat(`public${painting.src}`)).isFile(), painting.src);
+    for (const lang of ['hu', 'en', 'de'])
+      assert.ok(painting.alt[lang]?.length > 0);
+  }
+  const visible = new Set();
+  for (const [path, all] of docs) {
+    for (const frame of all.filter((n) => n.tagName === 'painting-viewer')) {
+      const images = nodes(frame).filter((n) => n.tagName === 'img');
+      const first = images.find((n) => attr(n, 'data-active') !== undefined);
+      assert.ok(
+        first && attr(first, 'src') && attr(first, 'alt'),
+        `${path}: static fallback`,
+      );
+      visible.add(attr(first, 'src'));
+      const playlist = JSON.parse(attr(frame, 'data-slides'));
+      assert.ok(
+        playlist.every((p) => paintings.some((item) => item.src === p.src)),
+        path,
+      );
+      assert.ok(
+        nodes(frame).some(
+          (n) => n.tagName === 'button' && attr(n, 'aria-label'),
+        ),
+        `${path}: pause control`,
+      );
+    }
+  }
+  assert.equal(
+    visible.size,
+    paintings.length,
+    'All paintings should appear across server-rendered pages',
+  );
 });
