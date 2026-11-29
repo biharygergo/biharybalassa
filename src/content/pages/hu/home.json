@@ -2,8 +2,8 @@
   "path": "/",
   "lang": "hu",
   "kind": "home",
-  "title": "Jogi tanácsadás. Vállalatoknak.",
-  "seoTitle": "Vállalati jogi tanácsadás és képviselet",
+  "title": "Gazdasági jogi tanácsadás és képviselet",
+  "seoTitle": "Gazdasági jogi tanácsadás és képviselet",
   "description": "A 2002-ben alapított Bihary Balassa Ügyvédi Iroda magyar és nemzetközi vállalatokat képvisel tranzakciókban, finanszírozási ügyekben és gazdasági jogvitákban.",
   "alternates": {
     "hu": "/",
@@ -12,9 +12,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Bihary Balassa · 2002 óta",
-      "heading": ["Jogi tanácsadás.", "Vállalatoknak."],
-      "intro": "Magyar és nemzetközi vállalatokat képviselünk vállalatfelvásárlásokban, finanszírozási és ingatlanügyletekben, valamint gazdasági jogvitákban.",
+      "eyebrow": "Bihary Balassa Ügyvédi Iroda",
+      "heading": "Gazdasági jogi tanácsadás és képviselet",
+      "intro": "2002 óta képviselünk magyar és nemzetközi vállalatokat társasági jogi ügyekben, vállalatfelvásárlásokban és gazdasági jogvitákban.",
       "languageNote": "Magyar, angol és német nyelven dolgozunk."
     },
     "about": {

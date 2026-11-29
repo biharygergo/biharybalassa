@@ -36,10 +36,6 @@
   font-size: clamp(48px, 5.2vw, 76px);
   margin: 25px 0 0;
 }
-.hero h1 em {
-  font-weight: 400;
-  color: var(--brand);
-}
 .intro {
   max-width: 380px;
   margin-left: auto;

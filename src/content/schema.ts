@@ -46,7 +46,7 @@ export const pageSchema = z.discriminatedUnion('kind', [
     home: z.object({
       hero: z.object({
         eyebrow: z.string(),
-        heading: z.tuple([z.string(), z.string()]),
+        heading: z.string().min(1),
         intro: z.string(),
         languageNote: z.string(),
       }),

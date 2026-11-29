@@ -2,8 +2,8 @@
   "path": "/en/",
   "lang": "en",
   "kind": "home",
-  "title": "Legal counsel. For businesses.",
-  "seoTitle": "Corporate legal advice and representation",
+  "title": "Business law advice and representation",
+  "seoTitle": "Business law advice and representation",
   "description": "Established in 2002, Bihary Balassa advises Hungarian and international businesses on corporate transactions, financing, real estate and commercial disputes.",
   "alternates": {
     "hu": "/",
@@ -12,9 +12,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Bihary Balassa · Established 2002",
-      "heading": ["Legal counsel.", "For businesses."],
-      "intro": "We advise Hungarian and international businesses on acquisitions, financing, property transactions and commercial disputes.",
+      "eyebrow": "Bihary Balassa",
+      "heading": "Business law advice and representation",
+      "intro": "Since 2002, we have advised and represented Hungarian and international businesses in corporate matters, acquisitions and commercial disputes.",
       "languageNote": "We work in Hungarian, English and German."
     },
     "about": {

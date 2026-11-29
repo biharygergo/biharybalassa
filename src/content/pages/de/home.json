@@ -2,8 +2,8 @@
   "path": "/de/",
   "lang": "de",
   "kind": "home",
-  "title": "Rechtsberatung. Für Unternehmen.",
-  "seoTitle": "Rechtliche Beratung und Vertretung von Unternehmen",
+  "title": "Wirtschaftsrechtliche Beratung und Vertretung",
+  "seoTitle": "Wirtschaftsrechtliche Beratung und Vertretung",
   "description": "Seit 2002 berät Bihary Balassa ungarische und internationale Unternehmen bei Unternehmenskäufen, Finanzierungen, Immobiliengeschäften und wirtschaftsrechtlichen Streitigkeiten.",
   "alternates": {
     "hu": "/",
@@ -12,9 +12,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Bihary Balassa · Gegründet 2002",
-      "heading": ["Rechtsberatung.", "Für Unternehmen."],
-      "intro": "Wir beraten und vertreten ungarische und internationale Unternehmen bei Unternehmenskäufen, Finanzierungen, Immobiliengeschäften und wirtschaftsrechtlichen Streitigkeiten.",
+      "eyebrow": "Bihary Balassa",
+      "heading": "Wirtschaftsrechtliche Beratung und Vertretung",
+      "intro": "Seit 2002 beraten und vertreten wir ungarische und internationale Unternehmen in gesellschaftsrechtlichen Angelegenheiten, bei Unternehmenskäufen und in wirtschaftsrechtlichen Streitigkeiten.",
       "languageNote": "Wir arbeiten auf Ungarisch, Englisch und Deutsch."
     },
     "about": {
