@@ -55,6 +55,20 @@ export const pageSchema = z.discriminatedUnion('kind', [
         text: z.string(),
         linkLabel: z.string(),
       }),
+      experience: z.object({
+        title: z.string(),
+        linkLabel: z.string(),
+        items: z
+          .array(
+            z.object({
+              title: z.string(),
+              sector: z.string(),
+              summary: z.string(),
+              path,
+            }),
+          )
+          .min(1),
+      }),
       founders: z.object({
         title: z.string(),
         paths: z.array(path).min(1),

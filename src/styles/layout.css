@@ -622,3 +622,42 @@ footer {
   font-size: 22px;
   padding-bottom: 60px;
 }
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+}
+.experience-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-top: 1px solid var(--line);
+  padding: 28px 0 8px;
+  text-decoration: none;
+}
+.experience-card .eyebrow {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+.experience-card h3 {
+  margin: 20px 0 0;
+}
+.experience-card p {
+  color: var(--text);
+}
+.experience-card .text-link {
+  margin-top: auto;
+  padding-top: 10px;
+  text-decoration: underline;
+}
+.experience-card:hover h3 {
+  color: var(--brand);
+}
+@media (max-width: 620px) {
+  .experience-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

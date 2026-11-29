@@ -64,6 +64,34 @@ const items = practicesFor(pages, lang).map((practice) => ({
     </div>
   </div>
 </section>
+<section class="section">
+  <div class="section-title">
+    <h2>{home.experience.title}</h2>
+  </div>
+  <div class="experience-grid">
+    {home.experience.items.map((matter) => (
+      <a class="experience-card" href={matter.path}>
+        <span class="eyebrow">{matter.sector}</span>
+        <h3>{matter.title}</h3>
+        <p>{matter.summary}</p>
+        <span class="text-link">{home.experience.linkLabel}</span>
+      </a>
+    ))}
+  </div>
+</section>
+<section id="csapat" class="section">
+  <div class="section-head">
+    <h2>{home.founders.title}</h2>
+    <a class="text-link" href={paths.team}>
+      {home.founders.linkLabel}
+    </a>
+  </div>
+  <div class="team">
+    {founders.map((person) => (
+      <PersonCard person={person} />
+    ))}
+  </div>
+</section>
 <section id="szakteruletek" class="section">
   <div class="section-title">
     <h2>{c.expertise}</h2>
@@ -80,19 +108,6 @@ const items = practicesFor(pages, lang).map((practice) => ({
       </section>
     ))}
   </noscript>
-</section>
-<section id="csapat" class="section">
-  <div class="section-head">
-    <h2>{home.founders.title}</h2>
-    <a class="text-link" href={paths.team}>
-      {home.founders.linkLabel}
-    </a>
-  </div>
-  <div class="team">
-    {founders.map((person) => (
-      <PersonCard person={person} />
-    ))}
-  </div>
 </section>
 <section class="art-section">
   <div>

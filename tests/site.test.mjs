@@ -52,6 +52,14 @@ test('content conforms to each page type and language links are reciprocal', () 
       assert.equal(translated.alternates[page.lang], page.path);
       assert.equal(translated.kind, page.kind);
     }
+    for (const matter of page.home?.experience.items || []) {
+      assert.equal(
+        byPath.get(matter.path)?.kind,
+        'article',
+        `${page.path}: selected work must link to its source article`,
+      );
+      assert.equal(byPath.get(matter.path)?.lang, page.lang);
+    }
     for (const path of page.relatedPeople || page.home?.founders.paths || []) {
       assert.equal(
         byPath.get(path)?.kind,
