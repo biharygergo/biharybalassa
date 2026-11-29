@@ -1,0 +1,43 @@
+{
+  "path": "/people/adam-robert-maraz/",
+  "lang": "hu",
+  "kind": "profile",
+  "title": "Dr. Maráz Ádám Róbert",
+  "seoTitle": "Dr. Maráz Ádám Róbert – Ügyvéd",
+  "description": "Dr. Maráz Ádám Róbert ügyvéd, a Budapesti Ügyvédi Kamara tagja. Szakterületei: társasági jog, peres képviselet, büntetőjog és ingatlanjog.",
+  "alternates": {
+    "hu": "/people/adam-robert-maraz/",
+    "en": "/en/people/adam-robert-maraz/",
+    "de": "/de/people/adam-robert-maraz/"
+  },
+  "role": "Ügyvéd",
+  "group": "colleagues",
+  "image": "/images/people/adam-robert-maraz.webp",
+  "body": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Dr. Maráz Ádám Róbert ügyvéd, a Budapesti Ügyvédi Kamara tagja. Jogi diplomáját 2021-ben szerezte az ELTE Állam- és Jogtudományi Karán, jogi szakvizsgáját 2025-ben tette le. Szakmai ismereteit 2023-ban a TOOLS Higher Education angol jogi szaknyelvi képzésének elvégzésével bővítette."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Szakmai pályafutását a Fővárosi Törvényszék Közigazgatási Kollégiumában kezdte, ahol átfogó ismereteket szerzett a hatósági és bírósági döntéshozatal gyakorlatáról. Ügyvédjelöltként elsősorban társasági jogi ügyletekkel és polgári peres eljárásokkal foglalkozott; büntetőjogi tapasztalatait Dr. Papp Gábor ügyvéd mellett szerezte."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Fő szakterületei a társasági jog, a peres képviselet, a büntetőjog és az ingatlanjog."
+        }
+      ]
+    }
+  ],
+  "showArtwork": false
+}

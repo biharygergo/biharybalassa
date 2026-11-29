@@ -1,0 +1,43 @@
+{
+  "path": "/de/people/adam-robert-maraz/",
+  "lang": "de",
+  "kind": "profile",
+  "title": "Dr. Ádám Róbert Maráz",
+  "seoTitle": "Dr. Ádám Róbert Maráz – Rechtsanwalt",
+  "description": "Dr. Ádám Róbert Maráz, Rechtsanwalt und Mitglied der Budapester Anwaltskammer. Schwerpunkte: Gesellschaftsrecht, Prozessvertretung, Strafrecht und Immobilienrecht.",
+  "alternates": {
+    "hu": "/people/adam-robert-maraz/",
+    "en": "/en/people/adam-robert-maraz/",
+    "de": "/de/people/adam-robert-maraz/"
+  },
+  "role": "Rechtsanwalt",
+  "group": "colleagues",
+  "image": "/images/people/adam-robert-maraz.webp",
+  "body": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Rechtsanwalt Dr. Ádám Róbert Maráz ist Mitglied der Budapester Anwaltskammer. Im Jahr 2021 schloss er sein Jurastudium an der Fakultät für Staats- und Rechtswissenschaften der ELTE ab und legte 2025 sein juristisches Fachexamen ab. Seine Fachkenntnisse erweiterte er 2023 durch eine Fortbildung in englischer Rechtsfachsprache bei TOOLS Higher Education."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Seine berufliche Laufbahn begann er bei der Verwaltungskammer des Hauptstädtischen Gerichts, wo er umfassende Kenntnisse über die Praxis der behördlichen und gerichtlichen Entscheidungsfindung erwarb. Als Rechtsreferendar befasste er sich in erster Linie mit gesellschaftsrechtlichen Transaktionen und zivilrechtlichen Verfahren; seine strafrechtliche Praxis erwarb er an der Seite von Rechtsanwalt Dr. Gábor Papp."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Seine Hauptfachgebiete sind Gesellschaftsrecht, Prozessvertretung, Strafrecht und Immobilienrecht."
+        }
+      ]
+    }
+  ],
+  "showArtwork": false
+}

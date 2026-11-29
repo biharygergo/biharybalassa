@@ -16,7 +16,10 @@
     "Nationale und internationale Schiedsverfahren",
     "Verhandlungslösungen bei Streitigkeiten"
   ],
-  "relatedPeople": ["/de/people/daniel-kurcz/"],
+  "relatedPeople": [
+    "/de/people/daniel-kurcz/",
+    "/de/people/adam-robert-maraz/"
+  ],
   "order": 3,
   "body": [
     {

@@ -16,7 +16,10 @@
     "Domestic and international arbitration",
     "Negotiated dispute resolution"
   ],
-  "relatedPeople": ["/en/people/daniel-kurcz/"],
+  "relatedPeople": [
+    "/en/people/daniel-kurcz/",
+    "/en/people/adam-robert-maraz/"
+  ],
   "order": 3,
   "body": [
     {
