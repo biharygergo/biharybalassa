@@ -138,5 +138,20 @@
   },
   "news/legal-assistant-vacancy": {
     "hu": "/hirek/jogi-asszisztens-allashirdetes/"
+  },
+  "news/budapest-office-development-lease": {
+    "hu": "/hirek/budapesti-irodafejlesztes-es-berlet/",
+    "en": "/en/news/budapest-office-development-lease/",
+    "de": "/de/aktuelles/bueroentwicklung-und-bueromiete-budapest/"
+  },
+  "news/care-home-sale": {
+    "hu": "/hirek/idosotthon-ertekesitese/",
+    "en": "/en/news/care-home-sale/",
+    "de": "/de/aktuelles/verkauf-eines-seniorenheims/"
+  },
+  "news/whistleblowing-investigation": {
+    "hu": "/hirek/whistleblowing-vizsgalat-es-mediacio/",
+    "en": "/en/news/whistleblowing-investigation/",
+    "de": "/de/aktuelles/hinweisgebermeldung-interne-untersuchung-und-mediation/"
   }
 }
