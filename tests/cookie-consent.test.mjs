@@ -120,7 +120,9 @@ test('saved choices, expiry, blocked storage and preview host', () => {
   assert.equal(blocked.scripts.length, 0);
   const preview = setup({ hostname: 'example.web.app' });
   assert.equal(preview.scripts.length, 0);
-  assert.equal(preview.elements.settings.hidden, true);
+  assert.equal(preview.elements.settings.hidden, false);
+  preview.elements.accept.click();
+  assert.equal(preview.scripts.length, 0);
 });
 
 test('local preview shows consent controls without loading analytics after acceptance', () => {
@@ -135,5 +137,34 @@ test('local preview shows consent controls without loading analytics after accep
     assert.equal(s.elements.banner.hidden, false);
   }
   const preview = setup({ hostname: 'example.web.app', localPreview: true });
-  assert.equal(preview.elements.settings.hidden, true);
+  assert.equal(preview.elements.settings.hidden, false);
+  preview.elements.accept.click();
+  assert.equal(preview.scripts.length, 0);
+});
+
+test('Firebase live hosts show consent controls without sending analytics', () => {
+  for (const hostname of [
+    'biharybalassa-99e15.web.app',
+    'biharybalassa-99e15.firebaseapp.com',
+  ]) {
+    const s = setup({ hostname });
+    assert.equal(s.elements.banner.hidden, false);
+    assert.equal(s.elements.settings.hidden, false);
+    s.elements.accept.click();
+    assert.equal(s.elements.banner.hidden, true);
+    assert.equal(s.scripts.length, 0);
+    s.elements.settings.click();
+    assert.equal(s.elements.banner.hidden, false);
+  }
+});
+
+test('both apex and www domains load analytics only after acceptance', () => {
+  for (const hostname of ['biharybalassa.hu', 'www.biharybalassa.hu']) {
+    const s = setup({ hostname });
+    assert.equal(s.scripts.length, 0);
+    assert.equal(s.elements.banner.hidden, false);
+    s.elements.accept.click();
+    assert.equal(s.scripts.length, 1);
+    assert.equal(s.saved().accepted, true);
+  }
 });
