@@ -1,0 +1,40 @@
+{
+  "path": "/de/expertise/internal-investigations-whistleblowing/",
+  "lang": "de",
+  "kind": "practice",
+  "title": "Interne Untersuchungen und Hinweisgebermeldungen",
+  "seoTitle": "Interne Untersuchungen und Hinweisgebermeldungen",
+  "description": "Wir beraten Arbeitgeber und Unternehmensleitungen bei der Untersuchung interner Hinweisgebermeldungen und der Beilegung von Konflikten am Arbeitsplatz.",
+  "alternates": {
+    "hu": "/expertise/internal-investigations-whistleblowing/",
+    "en": "/en/expertise/internal-investigations-whistleblowing/",
+    "de": "/de/expertise/internal-investigations-whistleblowing/"
+  },
+  "intro": "Wir beraten Arbeitgeber und Unternehmensleitungen bei der Untersuchung interner Hinweisgebermeldungen und der Beilegung von Konflikten am Arbeitsplatz.",
+  "services": [
+    "Rechtliche Ersteinschätzung von Hinweisgebermeldungen und Planung interner Untersuchungen",
+    "Koordination von Untersuchungsteams, Auswertung von Unterlagen und Zeugenbefragungen",
+    "Beratung zu arbeitsrechtlichen Maßnahmen, Mediation und Prävention"
+  ],
+  "relatedPeople": [],
+  "order": 6,
+  "body": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Wir koordinierten ein internationales Team, das eine Meldung von einem ungarischen Standort eines multinationalen Unternehmens untersuchte. Dabei werteten wir interne Unterlagen und Kommunikation aus und befragten mehr als zwanzig Zeugen. Nach der Sachverhaltsaufklärung wirkten wir an der außergerichtlichen Beilegung des Konflikts mit."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Interne Untersuchung einer Hinweisgebermeldung und Mediation in einem internationalen Unternehmen",
+          "href": "/de/news/whistleblowing-investigation/"
+        }
+      ]
+    }
+  ]
+}

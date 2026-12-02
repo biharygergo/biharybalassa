@@ -36,6 +36,24 @@
       "linkLabel": "Mehr zum Mandat",
       "items": [
         {
+          "title": "Büroentwicklung und Büromiete in Budapest",
+          "sector": "Immobilienrecht · Technologie",
+          "summary": "Wir berieten bei einem geplanten maßgeschneiderten Büroprojekt in Budapest und verhandelten die Verlängerung des bestehenden Mietvertrags.",
+          "path": "/de/news/budapest-office-development-lease/"
+        },
+        {
+          "title": "Interne Untersuchung und Mediation",
+          "sector": "Arbeitsrecht · Compliance",
+          "summary": "Wir leiteten eine internationale interne Untersuchung und wirkten an der außergerichtlichen Beilegung des Konflikts mit.",
+          "path": "/de/news/whistleblowing-investigation/"
+        },
+        {
+          "title": "Verkauf eines Seniorenheims",
+          "sector": "M&A · Gesundheits- und Sozialwesen",
+          "summary": "Wir vertraten den Verkäufer eines Seniorenheims von der Käufersuche bis zum Vollzug der Transaktion.",
+          "path": "/de/news/care-home-sale/"
+        },
+        {
           "title": "Antenna Hungária",
           "sector": "M&A · Telekommunikation",
           "summary": "Beratung des Käufers beim Erwerb von Antenna Hungária, von der rechtlichen Due Diligence bis zur Verhandlung der Transaktionsverträge.",
