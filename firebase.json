@@ -156,6 +156,16 @@
         "type": 301
       },
       {
+        "source": "/cookie-notice",
+        "destination": "/suti-tajekoztato/",
+        "type": 301
+      },
+      {
+        "source": "/cookie-notice/",
+        "destination": "/suti-tajekoztato/",
+        "type": 301
+      },
+      {
         "source": "/de/about",
         "destination": "/de/kanzlei/",
         "type": 301
@@ -233,6 +243,16 @@
       {
         "source": "/de/contact/",
         "destination": "/de/kontakt/",
+        "type": 301
+      },
+      {
+        "source": "/de/cookie-notice",
+        "destination": "/de/cookie-hinweise/",
+        "type": 301
+      },
+      {
+        "source": "/de/cookie-notice/",
+        "destination": "/de/cookie-hinweise/",
         "type": 301
       },
       {

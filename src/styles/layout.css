@@ -386,6 +386,7 @@ footer {
   text-decoration: underline;
 }
 .fine {
+  flex-wrap: wrap;
   border-top: 1px solid var(--line);
   margin-top: 60px;
   padding-top: 20px;
@@ -395,7 +396,15 @@ footer {
   justify-content: space-between;
   gap: 20px;
 }
+.fine > a {
+  display: block;
+  flex-shrink: 0;
+}
+.fine > span {
+  min-width: 0;
+}
 .fine img {
+  display: block;
   width: 260px;
   height: auto;
 }
@@ -609,7 +618,9 @@ footer {
     font-size: 30px;
   }
   .fine {
-    display: block;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
   }
   .fine img {
     width: 220px;

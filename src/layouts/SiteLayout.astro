@@ -13,6 +13,7 @@ import {
 import { copy, routes } from '../lib/content';
 import site from '../data/site.json';
 import Navigation from '../components/Navigation';
+import CookieConsent from '../components/CookieConsent.astro';
 import '../styles/site.css';
 interface Props {
   title: string;
@@ -43,6 +44,10 @@ const canonical = absolute(path);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="google-site-verification"
+      content="iy6eALvJrm2moahm_ClV_x9R0gFSSeINjaGFxe_SbFM"
+    />
     <title>{title} | {site.shortName}</title>
     <meta name="description" content={description} />
     <meta
@@ -153,6 +158,7 @@ const canonical = absolute(path);
             />
           </a>
           <span>{site.name}</span>
+          <CookieConsent lang={lang} />
         </div>
       </footer>
     </div>

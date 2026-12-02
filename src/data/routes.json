@@ -158,5 +158,10 @@
     "hu": "/szakteruletek/belso-vizsgalatok-es-visszaeles-bejelentesek/",
     "en": "/en/expertise/internal-investigations-whistleblowing/",
     "de": "/de/rechtsgebiete/interne-untersuchungen-und-hinweisgebermeldungen/"
+  },
+  "cookie-notice": {
+    "hu": "/suti-tajekoztato/",
+    "en": "/en/cookie-notice/",
+    "de": "/de/cookie-hinweise/"
   }
 }
