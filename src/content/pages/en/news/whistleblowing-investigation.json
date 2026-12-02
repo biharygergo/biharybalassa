@@ -1,0 +1,81 @@
+{
+  "path": "/en/news/whistleblowing-investigation/",
+  "lang": "en",
+  "kind": "article",
+  "title": "Whistleblowing investigation and mediation at a multinational company",
+  "seoTitle": "Whistleblowing investigation and mediation at a multinational company",
+  "description": "We led an international internal investigation and helped resolve the resulting workplace dispute out of court.",
+  "alternates": {
+    "hu": "/news/whistleblowing-investigation/",
+    "en": "/en/news/whistleblowing-investigation/",
+    "de": "/de/news/whistleblowing-investigation/"
+  },
+  "published": "2026-12-02",
+  "body": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Our firm advised a multinational company with regional operations on the investigation and resolution of a sensitive internal whistleblowing report."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "A complaint from one of the company’s Hungarian sites raised concerns about possible misconduct involving the prohibition of racial discrimination and the company’s ethical standards. Management treated the matter as a priority, and a dedicated international team investigated under our firm’s direction."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Our role in the investigation and resolution"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Leading the international investigation:",
+            "strong": true
+          },
+          {
+            "text": " We designed and led the fact-finding process, coordinating the international investigation team in line with Hungarian employment law and international compliance standards."
+          }
+        ],
+        [
+          {
+            "text": "Reviewing evidence and interviewing witnesses:",
+            "strong": true
+          },
+          {
+            "text": " We examined relevant documents and internal communications and conducted structured interviews with more than twenty witnesses in accordance with applicable legal requirements."
+          }
+        ],
+        [
+          {
+            "text": "Mediation and resolution:",
+            "strong": true
+          },
+          {
+            "text": " Once the facts had been established, we helped mediate between the parties involved. The matter concluded with an apology accepted by the parties and an appropriate disciplinary warning."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "The discreet, thorough and impartial process helped resolve the dispute out of court. Following the investigation, management introduced broader preventive measures and required staff to attend awareness training to support an inclusive workplace that complies with the law."
+        }
+      ]
+    }
+  ]
+}

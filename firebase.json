@@ -366,6 +366,26 @@
         "type": 301
       },
       {
+        "source": "/de/news/budapest-office-development-lease",
+        "destination": "/de/aktuelles/bueroentwicklung-und-bueromiete-budapest/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/budapest-office-development-lease/",
+        "destination": "/de/aktuelles/bueroentwicklung-und-bueromiete-budapest/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/care-home-sale",
+        "destination": "/de/aktuelles/verkauf-eines-seniorenheims/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/care-home-sale/",
+        "destination": "/de/aktuelles/verkauf-eines-seniorenheims/",
+        "type": 301
+      },
+      {
         "source": "/de/news/gdpr-preparation",
         "destination": "/de/aktuelles/vorbereitung-auf-die-dsgvo/",
         "type": 301
@@ -393,6 +413,16 @@
       {
         "source": "/de/news/transaction-completed/",
         "destination": "/de/aktuelles/erwerb-von-antenna-hungaria/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/whistleblowing-investigation",
+        "destination": "/de/aktuelles/hinweisgebermeldung-interne-untersuchung-und-mediation/",
+        "type": 301
+      },
+      {
+        "source": "/de/news/whistleblowing-investigation/",
+        "destination": "/de/aktuelles/hinweisgebermeldung-interne-untersuchung-und-mediation/",
         "type": 301
       },
       {
@@ -886,6 +916,26 @@
         "type": 301
       },
       {
+        "source": "/news/budapest-office-development-lease",
+        "destination": "/hirek/budapesti-irodafejlesztes-es-berlet/",
+        "type": 301
+      },
+      {
+        "source": "/news/budapest-office-development-lease/",
+        "destination": "/hirek/budapesti-irodafejlesztes-es-berlet/",
+        "type": 301
+      },
+      {
+        "source": "/news/care-home-sale",
+        "destination": "/hirek/idosotthon-ertekesitese/",
+        "type": 301
+      },
+      {
+        "source": "/news/care-home-sale/",
+        "destination": "/hirek/idosotthon-ertekesitese/",
+        "type": 301
+      },
+      {
         "source": "/news/coronavirus-corporate-decisions",
         "destination": "/hirek/koronavirus-tarsasagi-jogi-valtozasok/",
         "type": 301
@@ -983,6 +1033,16 @@
       {
         "source": "/news/transaction-completed/",
         "destination": "/hirek/antenna-hungaria-felvasarlas/",
+        "type": 301
+      },
+      {
+        "source": "/news/whistleblowing-investigation",
+        "destination": "/hirek/whistleblowing-vizsgalat-es-mediacio/",
+        "type": 301
+      },
+      {
+        "source": "/news/whistleblowing-investigation/",
+        "destination": "/hirek/whistleblowing-vizsgalat-es-mediacio/",
         "type": 301
       },
       {

@@ -1,0 +1,81 @@
+{
+  "path": "/news/whistleblowing-investigation/",
+  "lang": "hu",
+  "kind": "article",
+  "title": "Komplex whistleblowing-vizsgálat és mediáció egy nemzetközi nagyvállalatnál",
+  "seoTitle": "Komplex whistleblowing-vizsgálat és mediáció egy nemzetközi nagyvállalatnál",
+  "description": "Nemzetközi belső vizsgálat vezetése és közreműködés a bejelentés nyomán kialakult munkahelyi konfliktus peren kívüli rendezésében.",
+  "alternates": {
+    "hu": "/news/whistleblowing-investigation/",
+    "en": "/en/news/whistleblowing-investigation/",
+    "de": "/de/news/whistleblowing-investigation/"
+  },
+  "published": "2026-12-02",
+  "body": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Ügyvédi irodánk teljes körű jogi támogatást nyújtott egy regionális szinten működő nemzetközi nagyvállalat számára egy kiemelt érzékenységű belső visszaélés-bejelentési (whistleblowing) ügy kivizsgálásában és rendezésében."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "A vállalat egyik magyarországi telephelyéről érkezett panaszbejelentés nyomán olyan belső visszásságok gyanúja merült fel, amelyek a faji diszkrimináció tilalmát és a vállalati etikai alapelveket is érintették. A cégvezetés kiemelt súllyal kezelte a helyzetet, ezért a tényfeltárást irodánk szakmai irányításával egy dedikált nemzetközi munkacsoport folytatta le."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Irodánk feladatai a vizsgálat és a rendezés során:"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "text": "Nemzetközi vizsgálat vezetése:",
+            "strong": true
+          },
+          {
+            "text": " A tényfeltáró eljárás teljes körű megtervezése és levezénylése a nemzetközi vizsgálócsapat munkájának koordinálásával, a hazai munkajogi és a nemzetközi megfelelőségi (compliance) sztenderdek szigorú betartása mellett."
+          }
+        ],
+        [
+          {
+            "text": "Átfogó bizonyítási eljárás:",
+            "strong": true
+          },
+          {
+            "text": " A releváns írásos bizonyítékok és belső kommunikáció alapos elemzése, valamint több mint húsz tanú strukturált, jogszerű keretek között zajló meghallgatása a tényállás teljes körű feltárása érdekében."
+          }
+        ],
+        [
+          {
+            "text": "Mediáció és jogi lezárás:",
+            "strong": true
+          },
+          {
+            "text": " A valós tényállás tisztázását követően irodánk aktívan közreműködött az érintett felek közötti mediációban, amelynek eredményeként az ügy kölcsönösen elfogadott bocsánatkéréssel, valamint megfelelő munkajogi fegyelmi figyelmeztetéssel zárult."
+          }
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "A diszkrét, alapos és pártatlan eljárásnak köszönhetően a konfliktust sikerült peren kívül, megnyugtató módon rendezni. A vizsgálat tanulságaira építve a vállalat vezetése átfogó megelőző lépéseket is tett, és érzékenyítő tréningeket írt elő munkavállalói számára a befogadó és jogszerű munkahelyi kultúra hosszú távú megerősítése érdekében."
+        }
+      ]
+    }
+  ]
+}
