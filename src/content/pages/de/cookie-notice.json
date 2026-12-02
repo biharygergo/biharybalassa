@@ -1,0 +1,122 @@
+{
+  "path": "/de/cookie-hinweise/",
+  "lang": "de",
+  "kind": "page",
+  "title": "Cookie-Hinweise",
+  "seoTitle": "Cookie-Hinweise",
+  "description": "Mit Ihrer Einwilligung verwenden wir Statistik-Cookies, um Websitebesuche zu messen. Sie können Ihre Auswahl jederzeit unter Cookie-Einstellungen ändern.",
+  "alternates": {
+    "hu": "/suti-tajekoztato/",
+    "en": "/en/cookie-notice/",
+    "de": "/de/cookie-hinweise/"
+  },
+  "body": [
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Wer ist verantwortlich?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Diese Website wird von Bihary Balassa Ügyvédi Iroda, 1121 Budapest, Zugligeti út 3., Ungarn, betrieben. Bei Datenschutzfragen wenden Sie sich an office@biharybalassa.hu."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Besuchsmessung"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Wir laden Google Analytics (Google Ireland Limited) nur mit Ihrer vorherigen Einwilligung. Dabei können Informationen zu besuchten Seiten, Interaktionen, verweisenden Seiten, Browser und Gerät mithilfe von Cookie-Kennungen erfasst werden. Dies dient dem Verständnis der Websitebesuche und der Nutzung. Google Signals und personalisierte Werbung sind deaktiviert."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Speicherung und Dauer"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Wir speichern Ihre Auswahl für 180 Tage im lokalen Browserspeicher unter bb-analytics-consent-v1, um Ihre Einstellung zu berücksichtigen. Google Analytics kann _ga- und _ga_…-Cookies zur Unterscheidung von Besuchern und Sitzungen verwenden. Ihre standardmäßige Laufzeit beträgt bis zu zwei Jahre und kann bei erneuten Besuchen verlängert werden; Ihr Browser kann sie früher löschen. Die Aufbewahrung von Daten auf Googles Servern richtet sich gesondert nach den Einstellungen der Analytics-Property."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Ihre Auswahl"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Eine Ablehnung schränkt die Nutzung der Website nicht ein. Sie können Ihre Einwilligung jederzeit über Cookie-Einstellungen in der Fußzeile widerrufen. Wir stoppen dann die Messung und löschen die üblichen Analytics-Cookies dieser Website. Der Widerruf berührt nicht die Rechtmäßigkeit der vorherigen Verarbeitung."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Weitere Informationen und Ihre Rechte"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google kann Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten. Informationen zur Verarbeitung durch Google und zu internationalen Übermittlungen finden Sie unter den folgenden Links. Zur Ausübung Ihrer Rechte, etwa auf Auskunft oder Löschung, wenden Sie sich an uns. Sie können sich bei der ungarischen Datenschutzaufsichtsbehörde NAIH beschweren."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google Privacy Policy",
+          "href": "https://policies.google.com/privacy"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google Analytics: data retention",
+          "href": "https://support.google.com/analytics/answer/7667196"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "NAIH",
+          "href": "https://www.naih.hu/"
+        }
+      ]
+    }
+  ]
+}

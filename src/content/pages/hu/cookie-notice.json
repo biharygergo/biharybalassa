@@ -1,0 +1,122 @@
+{
+  "path": "/suti-tajekoztato/",
+  "lang": "hu",
+  "kind": "page",
+  "title": "Sütitájékoztató",
+  "seoTitle": "Sütitájékoztató",
+  "description": "Az Ön hozzájárulásával statisztikai sütiket használunk a weboldal látogatottságának mérésére. Választását a Sütibeállítások menüpontban bármikor módosíthatja.",
+  "alternates": {
+    "hu": "/suti-tajekoztato/",
+    "en": "/en/cookie-notice/",
+    "de": "/de/cookie-hinweise/"
+  },
+  "body": [
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Ki kezeli az adatokat?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "A weboldalt a Bihary Balassa Ügyvédi Iroda üzemelteti (1121 Budapest, Zugligeti út 3.). Adatvédelmi kérdéseivel az office@biharybalassa.hu címen fordulhat hozzánk."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Látogatottságmérés"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Csak az Ön előzetes hozzájárulásával töltjük be a Google Analytics szolgáltatást (Google Ireland Limited). A szolgáltatás a meglátogatott oldalakról, az oldalhasználatról, a hivatkozó oldalról, valamint a böngészőről és az eszközről gyűjthet adatokat, sütikhez kapcsolódó azonosítókkal. A cél a látogatottság és a weboldal használatának megértése. A Google Signals és a hirdetési személyre szabás ki van kapcsolva."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Tárolás és időtartam"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Választását a böngésző helyi tárhelyén, bb-analytics-consent-v1 néven, 180 napig tároljuk. Ez a beállítás megjegyzését szolgálja. A Google Analytics _ga és _ga_… sütiket használhat a látogatók és munkamenetek megkülönböztetésére; alapértelmezett élettartamuk legfeljebb két év, amely újabb látogatással megújulhat. A böngésző ezeket korábban is törölheti. A Google szerverein tárolt adatok megőrzése külön, az Analytics-tulajdon beállításaitól függ."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Az Ön választása"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Az elutasítás nem korlátozza a weboldal használatát. Hozzájárulását a lábléc Sütibeállítások gombjával bármikor visszavonhatja. Ekkor leállítjuk a mérést és töröljük a weboldal szokásos Analytics-sütijeit. A visszavonás a korábbi adatkezelés jogszerűségét nem érinti."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "További információ és jogok"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "A Google az Európai Gazdasági Térségen kívül is kezelhet adatokat. A Google adatkezeléséről és az adattovábbításokról az alábbi tájékoztatókban olvashat. Jogai gyakorlásáért, például hozzáférés vagy törlés kéréséért, forduljon hozzánk; panaszt tehet a Nemzeti Adatvédelmi és Információszabadság Hatóságnál (NAIH)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google Privacy Policy",
+          "href": "https://policies.google.com/privacy"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google Analytics: data retention",
+          "href": "https://support.google.com/analytics/answer/7667196"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "NAIH",
+          "href": "https://www.naih.hu/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+---
+import analyticsConfig from '../data/analytics.json';
+import type { Language } from '../content/schema';
+interface Props {
+  lang: Language;
+}
+const { lang } = Astro.props;
+const measurementId =
+  import.meta.env.GOOGLE_ANALYTICS_ID || analyticsConfig.measurementId;
+if (measurementId && !/^G-[A-Z0-9]+$/.test(measurementId)) {
+  throw new Error('GOOGLE_ANALYTICS_ID must be a GA4 measurement ID (G-…).');
+}
+const localPreview = import.meta.env.DEV;
+const enabled =
+  (import.meta.env.DEPLOY_ENV === 'production' || localPreview) &&
+  !!measurementId;
+const messages = {
+  hu: {
+    title: 'Sütibeállítások',
+    notice: 'Sütitájékoztató',
+    text: 'Az Ön hozzájárulásával statisztikai sütiket használunk a weboldal látogatottságának mérésére. Választását a Sütibeállítások menüpontban bármikor módosíthatja.',
+    accept: 'Statisztika engedélyezése',
+    reject: 'Elutasítás',
+    settings: 'Sütibeállítások',
+  },
+  en: {
+    title: 'Cookie preferences',
+    notice: 'Cookie notice',
+    text: 'With your permission, we use analytics cookies to measure website visits. You can change your choice anytime in Cookie preferences.',
+    accept: 'Allow analytics',
+    reject: 'Decline',
+    settings: 'Cookie preferences',
+  },
+  de: {
+    title: 'Cookie-Einstellungen',
+    notice: 'Cookie-Hinweise',
+    text: 'Mit Ihrer Einwilligung verwenden wir Statistik-Cookies, um Websitebesuche zu messen. Sie können Ihre Auswahl jederzeit unter Cookie-Einstellungen ändern.',
+    accept: 'Statistik erlauben',
+    reject: 'Ablehnen',
+    settings: 'Cookie-Einstellungen',
+  },
+}[lang];
+---
+
+{enabled && (
+  <div
+    data-cookie-consent
+    data-measurement-id={measurementId}
+    data-local-preview={localPreview ? 'true' : undefined}
+  >
+    <button class="cookie-settings" type="button" data-cookie-settings hidden>
+      {messages.settings}
+    </button>
+    <section
+      class="cookie-banner"
+      aria-labelledby="cookie-title"
+      data-cookie-banner
+      hidden
+    >
+      <h2 id="cookie-title">{messages.title}</h2>
+      <p>{messages.text}</p>
+      <a
+        class="cookie-notice"
+        href={
+          {
+            hu: '/suti-tajekoztato/',
+            en: '/en/cookie-notice/',
+            de: '/de/cookie-hinweise/',
+          }[lang]
+        }
+      >
+        {messages.notice}
+      </a>
+      <div class="cookie-actions">
+        <button type="button" data-cookie-reject>
+          {messages.reject}
+        </button>
+        <button type="button" data-cookie-accept>
+          {messages.accept}
+        </button>
+      </div>
+    </section>
+  </div>
+)}
+<script>
+  import { initConsent } from '../scripts/cookie-consent';
+  document
+    .querySelectorAll<HTMLElement>('[data-cookie-consent]')
+    .forEach(initConsent);
+</script>
+<style>
+  .cookie-settings {
+    border: 0;
+    padding: 8px 0;
+    background: transparent;
+    color: inherit;
+    text-decoration: underline;
+    font-size: 14px;
+  }
+  .cookie-banner {
+    position: fixed;
+    z-index: 100;
+    right: 20px;
+    bottom: 20px;
+    width: min(380px, calc(100vw - 40px));
+    max-height: calc(100dvh - 40px);
+    overflow: auto;
+    background: var(--paper);
+    color: var(--text);
+    border: 1px solid var(--line);
+    padding: 20px;
+    box-shadow: 0 8px 40px #102f5330;
+  }
+  .cookie-banner[hidden],
+  .cookie-settings[hidden] {
+    display: none;
+  }
+  .cookie-banner h2 {
+    font-size: 22px;
+    letter-spacing: -0.5px;
+    margin: 0 0 10px;
+  }
+  .cookie-banner p {
+    font-size: 14px;
+    line-height: 1.55;
+    margin: 0 0 16px;
+  }
+  .cookie-notice {
+    display: inline-block;
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+  .cookie-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .cookie-actions button {
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--ink);
+    padding: 10px 12px;
+    font-size: 14px;
+    min-height: 44px;
+  }
+  .cookie-actions button:hover {
+    background: var(--tint);
+  }
+  .cookie-actions [data-cookie-accept] {
+    background: var(--brand);
+    border-color: var(--brand);
+    color: #fff;
+  }
+  .cookie-actions [data-cookie-accept]:hover {
+    background: var(--ink);
+    border-color: var(--ink);
+  }
+</style>

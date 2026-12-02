@@ -82,3 +82,13 @@ Add the custom domain and apex-to-www redirect using Firebase Hosting's domain s
 `src/data/routes.json` is the public URL map, keyed by stable page IDs with HU, EN and DE paths. Content filenames and internal references keep their stable IDs; `src/lib/routes.ts` resolves them when loading content, including translated links, canonicals and structured data. Names use Hungarian order in Hungarian URLs.
 
 After editing a slug, run `npm run routes:generate`. This regenerates Firebase’s direct 301 redirects from `src/data/legacy-redirects.json` and the former canonical URLs. Keep previous URLs in the legacy map when changing an already published localized slug. Builds reject stale redirect configuration, conflicting routes and missing destinations.
+
+### Search Console and analytics
+
+The shared layout preserves the Google Search Console HTML verification tag from the WordPress homepage. Keep any existing DNS verification records when switching hosting.
+
+The existing GA4 web stream ID `G-15ZTQ8YTFK` is configured in `src/data/analytics.json`. Optionally override it with `GOOGLE_ANALYTICS_ID` in the build environment or the GitHub repository variable of the same name. The WordPress homepage exposed Jetpack statistics but no Google Analytics tag when inspected. WordPress/Jetpack scripts are not carried over.
+
+Analytics and its HU/EN/DE consent banner are enabled only in production builds with an ID configured, and the browser loads analytics only on `www.biharybalassa.hu`. Preview hosts never send events. Local development shows the banner and allows testing consent controls, while keeping Google Analytics disabled on localhost. Analytics is fully blocked until acceptance. The compact bottom-right banner uses the primary color for acceptance and an outlined decline button; visitors can reopen preferences in the footer and withdraw consent. The preference is stored locally for 180 days; if storage is unavailable it applies only to the current page. Withdrawal disables the tag, removes standard GA cookies and reloads the page. Google advertising consent and advertising features remain disabled. No banner is shown without analytics configured.
+
+The banner links to localized cookie notices describing the provider, cookie storage and withdrawal. Confirm the Analytics property's server-side data retention setting and reflect it in the notices before launch. Confirm receipt in GA4 Realtime and ownership in Search Console after the custom domain is live.

@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DEPLOY_ENV: production
+      GOOGLE_ANALYTICS_ID: ${{ vars.GOOGLE_ANALYTICS_ID }}
       INDEX_SITE: ${{ vars.INDEX_SITE == 'true' && 'true' || 'false' }}
       EXPECT_INDEX: ${{ vars.INDEX_SITE == 'true' && 'true' || 'false' }}
     steps:

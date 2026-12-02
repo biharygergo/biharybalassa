@@ -1,0 +1,122 @@
+{
+  "path": "/en/cookie-notice/",
+  "lang": "en",
+  "kind": "page",
+  "title": "Cookie notice",
+  "seoTitle": "Cookie notice",
+  "description": "With your permission, we use analytics cookies to measure website visits. You can change your choice anytime in Cookie preferences.",
+  "alternates": {
+    "hu": "/suti-tajekoztato/",
+    "en": "/en/cookie-notice/",
+    "de": "/de/cookie-hinweise/"
+  },
+  "body": [
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Who is responsible?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "This website is operated by Bihary Balassa Ügyvédi Iroda, 1121 Budapest, Zugligeti út 3., Hungary. Contact office@biharybalassa.hu with privacy questions."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Website analytics"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "We load Google Analytics (Google Ireland Limited) only with your prior consent. It may collect information about pages visited, website interactions, referring pages, browser and device, using cookie identifiers. We use this to understand visits and website use. Google Signals and advertising personalisation are disabled."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Storage and duration"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "We store your choice in your browser’s local storage as bb-analytics-consent-v1 for 180 days to remember your preference. Google Analytics may use _ga and _ga_… cookies to distinguish visitors and sessions. Their default lifetime is up to two years and may be renewed on subsequent visits; your browser may delete them sooner. Retention of data on Google’s servers is separate and depends on the Analytics property settings."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Your choice"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Declining does not restrict access to the website. You can withdraw consent at any time using Cookie preferences in the footer. We then stop tracking and remove the website’s standard Analytics cookies. Withdrawal does not affect the lawfulness of processing before withdrawal."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "content": [
+        {
+          "text": "Further information and your rights"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google may process data outside the European Economic Area. See the links below for information about Google’s processing and international transfers. Contact us to exercise your rights, such as requesting access or erasure. You may lodge a complaint with Hungary’s National Authority for Data Protection and Freedom of Information (NAIH)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google Privacy Policy",
+          "href": "https://policies.google.com/privacy"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Google Analytics: data retention",
+          "href": "https://support.google.com/analytics/answer/7667196"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "NAIH",
+          "href": "https://www.naih.hu/"
+        }
+      ]
+    }
+  ]
+}
