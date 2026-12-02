@@ -6,12 +6,8 @@ type AnalyticsWindow = Window & {
 };
 
 export function initConsent(root: HTMLElement) {
-  // Preview deployments and local development must never send production events.
+  // Show consent controls wherever rendered; collect analytics only on the canonical host.
   const productionHost = location.hostname === 'www.biharybalassa.hu';
-  const localPreview =
-    root.dataset.localPreview === 'true' &&
-    ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
-  if (!productionHost && !localPreview) return;
   const id = root.dataset.measurementId!;
   const banner = root.querySelector<HTMLElement>('[data-cookie-banner]')!;
   const settings = root.querySelector<HTMLButtonElement>(
