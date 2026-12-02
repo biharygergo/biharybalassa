@@ -7,7 +7,9 @@ type AnalyticsWindow = Window & {
 
 export function initConsent(root: HTMLElement) {
   // Show consent controls wherever rendered; collect analytics only on the canonical host.
-  const productionHost = location.hostname === 'www.biharybalassa.hu';
+  const productionHost = ['biharybalassa.hu', 'www.biharybalassa.hu'].includes(
+    location.hostname,
+  );
   const id = root.dataset.measurementId!;
   const banner = root.querySelector<HTMLElement>('[data-cookie-banner]')!;
   const settings = root.querySelector<HTMLButtonElement>(

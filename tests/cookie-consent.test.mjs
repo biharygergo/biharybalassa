@@ -157,3 +157,14 @@ test('Firebase live hosts show consent controls without sending analytics', () =
     assert.equal(s.elements.banner.hidden, false);
   }
 });
+
+test('both apex and www domains load analytics only after acceptance', () => {
+  for (const hostname of ['biharybalassa.hu', 'www.biharybalassa.hu']) {
+    const s = setup({ hostname });
+    assert.equal(s.scripts.length, 0);
+    assert.equal(s.elements.banner.hidden, false);
+    s.elements.accept.click();
+    assert.equal(s.scripts.length, 1);
+    assert.equal(s.saved().accepted, true);
+  }
+});
