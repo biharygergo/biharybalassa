@@ -36,6 +36,24 @@
       "linkLabel": "Részletesen a megbízásról",
       "items": [
         {
+          "title": "Budapesti irodafejlesztés és bérlet",
+          "sector": "Ingatlanjog · Technológia",
+          "summary": "Ingatlanjogi tanácsadás egy egyedi budapesti irodafejlesztés előkészítéséhez és a meglévő irodabérlet meghosszabbításához.",
+          "path": "/news/budapest-office-development-lease/"
+        },
+        {
+          "title": "Belső vizsgálat és mediáció",
+          "sector": "Munkajog · Megfelelőség",
+          "summary": "Nemzetközi belső vizsgálat vezetése és közreműködés a bejelentés nyomán kialakult munkahelyi konfliktus peren kívüli rendezésében.",
+          "path": "/news/whistleblowing-investigation/"
+        },
+        {
+          "title": "Idősek otthonának értékesítése",
+          "sector": "M&A · Egészségügyi és szociális ellátás",
+          "summary": "Az eladó képviselete egy idősek otthonának értékesítésében, a vevőkereséstől az ügylet zárásáig.",
+          "path": "/news/care-home-sale/"
+        },
+        {
           "title": "Antenna Hungária",
           "sector": "Vállalatfelvásárlás · Távközlés",
           "summary": "A vevő képviselete az Antenna Hungária Zrt. részvényeinek megszerzése során, a jogi átvilágítástól a tranzakciós szerződések tárgyalásáig.",

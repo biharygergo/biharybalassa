@@ -1,0 +1,40 @@
+{
+  "path": "/en/expertise/internal-investigations-whistleblowing/",
+  "lang": "en",
+  "kind": "practice",
+  "title": "Internal investigations and whistleblowing",
+  "seoTitle": "Internal investigations and whistleblowing",
+  "description": "We advise employers and company leadership on investigating internal whistleblowing reports and resolving workplace disputes.",
+  "alternates": {
+    "hu": "/expertise/internal-investigations-whistleblowing/",
+    "en": "/en/expertise/internal-investigations-whistleblowing/",
+    "de": "/de/expertise/internal-investigations-whistleblowing/"
+  },
+  "intro": "We advise employers and company leadership on investigating internal whistleblowing reports and resolving workplace disputes.",
+  "services": [
+    "Initial legal assessment of whistleblowing reports and investigation planning",
+    "Coordination of investigation teams, document review and witness interviews",
+    "Advice on employment measures, mediation and steps to prevent recurrence"
+  ],
+  "relatedPeople": [],
+  "order": 6,
+  "body": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "We coordinated an international team investigating a report from a multinational company’s Hungarian site. The investigation involved reviewing internal records and communications and interviewing more than twenty witnesses. Once the facts had been established, we helped resolve the matter out of court."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Whistleblowing investigation and mediation at a multinational company",
+          "href": "/en/news/whistleblowing-investigation/"
+        }
+      ]
+    }
+  ]
+}

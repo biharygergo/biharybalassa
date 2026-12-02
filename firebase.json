@@ -286,6 +286,16 @@
         "type": 301
       },
       {
+        "source": "/de/expertise/internal-investigations-whistleblowing",
+        "destination": "/de/rechtsgebiete/interne-untersuchungen-und-hinweisgebermeldungen/",
+        "type": 301
+      },
+      {
+        "source": "/de/expertise/internal-investigations-whistleblowing/",
+        "destination": "/de/rechtsgebiete/interne-untersuchungen-und-hinweisgebermeldungen/",
+        "type": 301
+      },
+      {
         "source": "/de/expertise/litigation-arbitration",
         "destination": "/de/rechtsgebiete/prozessfuehrung-und-schiedsverfahren/",
         "type": 301
@@ -833,6 +843,16 @@
       {
         "source": "/expertise/employment/",
         "destination": "/szakteruletek/munkajog/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/internal-investigations-whistleblowing",
+        "destination": "/szakteruletek/belso-vizsgalatok-es-visszaeles-bejelentesek/",
+        "type": 301
+      },
+      {
+        "source": "/expertise/internal-investigations-whistleblowing/",
+        "destination": "/szakteruletek/belso-vizsgalatok-es-visszaeles-bejelentesek/",
         "type": 301
       },
       {

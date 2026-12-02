@@ -26,6 +26,21 @@
           "text": "Im Arbeitsrecht beraten wir überwiegend Arbeitgeber. Unsere Tätigkeit reicht von der Begründung und Beendigung von Arbeitsverhältnissen bis zu betrieblichen Regelungen und Kollektivverträgen."
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Mehr zur Prüfung von Meldungen und zu arbeitsrechtlichen Maßnahmen finden Sie unter "
+        },
+        {
+          "text": "Interne Untersuchungen und Hinweisgebermeldungen",
+          "href": "/de/expertise/internal-investigations-whistleblowing/"
+        },
+        {
+          "text": "."
+        }
+      ]
     }
   ]
 }

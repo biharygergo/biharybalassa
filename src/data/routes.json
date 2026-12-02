@@ -153,5 +153,10 @@
     "hu": "/hirek/whistleblowing-vizsgalat-es-mediacio/",
     "en": "/en/news/whistleblowing-investigation/",
     "de": "/de/aktuelles/hinweisgebermeldung-interne-untersuchung-und-mediation/"
+  },
+  "expertise/internal-investigations-whistleblowing": {
+    "hu": "/szakteruletek/belso-vizsgalatok-es-visszaeles-bejelentesek/",
+    "en": "/en/expertise/internal-investigations-whistleblowing/",
+    "de": "/de/rechtsgebiete/interne-untersuchungen-und-hinweisgebermeldungen/"
   }
 }

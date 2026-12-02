@@ -36,6 +36,24 @@
       "linkLabel": "Read about the matter",
       "items": [
         {
+          "title": "Budapest office development and lease",
+          "sector": "Real estate · Technology",
+          "summary": "We advised on a planned build-to-suit office development in Budapest and negotiated an extension to the existing lease.",
+          "path": "/en/news/budapest-office-development-lease/"
+        },
+        {
+          "title": "Internal investigation and mediation",
+          "sector": "Employment · Compliance",
+          "summary": "We led an international internal investigation and helped resolve the resulting workplace dispute out of court.",
+          "path": "/en/news/whistleblowing-investigation/"
+        },
+        {
+          "title": "Sale of a care home",
+          "sector": "M&A · Health and social care",
+          "summary": "We represented the seller of a care home, from identifying a prospective buyer through to closing.",
+          "path": "/en/news/care-home-sale/"
+        },
+        {
           "title": "Antenna Hungária",
           "sector": "M&A · Telecommunications",
           "summary": "Advising the buyer on the acquisition of Antenna Hungária, from legal due diligence to negotiations on the transaction documents.",

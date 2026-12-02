@@ -1,0 +1,40 @@
+{
+  "path": "/expertise/internal-investigations-whistleblowing/",
+  "lang": "hu",
+  "kind": "practice",
+  "title": "Belső vizsgálatok és visszaélés-bejelentések",
+  "seoTitle": "Belső vizsgálatok és visszaélés-bejelentések",
+  "description": "Munkáltatóknak és vállalatvezetőknek nyújtunk jogi támogatást belső visszaélés-bejelentések kivizsgálásához és munkahelyi konfliktusok rendezéséhez.",
+  "alternates": {
+    "hu": "/expertise/internal-investigations-whistleblowing/",
+    "en": "/en/expertise/internal-investigations-whistleblowing/",
+    "de": "/de/expertise/internal-investigations-whistleblowing/"
+  },
+  "intro": "Munkáltatóknak és vállalatvezetőknek nyújtunk jogi támogatást belső visszaélés-bejelentések kivizsgálásához és munkahelyi konfliktusok rendezéséhez.",
+  "services": [
+    "Belső visszaélés-bejelentések jogi értékelése és a vizsgálat megtervezése",
+    "Vizsgálócsoportok koordinálása, iratok elemzése és tanúk meghallgatása",
+    "Munkajogi intézkedések, mediáció és megelőző lépések jogi támogatása"
+  ],
+  "relatedPeople": [],
+  "order": 6,
+  "body": [
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Egy nemzetközi nagyvállalat magyarországi telephelyéről érkezett bejelentés kivizsgálásában nemzetközi munkacsoportot koordináltunk. A tényfeltárás során belső iratokat és kommunikációt vizsgáltunk, és több mint húsz tanút hallgattunk meg. A vizsgálatot követően közreműködtünk az ügy peren kívüli rendezésében."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": [
+        {
+          "text": "Visszaélés-bejelentés kivizsgálása és mediáció egy nemzetközi nagyvállalatnál",
+          "href": "/news/whistleblowing-investigation/"
+        }
+      ]
+    }
+  ]
+}
